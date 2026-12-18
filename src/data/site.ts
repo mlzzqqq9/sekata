@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'jadwal-pesan-hampers-lebaran-perusahaan',
+    metaTitle: 'Jadwal Pesan Hampers Lebaran Perusahaan untuk Tim Pengadaan',
+    title: 'Jadwal Pesan Hampers Lebaran Perusahaan untuk Tim Pengadaan',
+    category: 'Hampers Lebaran',
+    image: 'jadwal-pesan-hampers-lebaran-perusahaan.webp',
+    excerpt: 'Susun jadwal pesan hampers Lebaran perusahaan dari brief, quotation, produksi, sampai kirim agar tiba sebelum cuti bersama. Cek timeline ini.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-18',
+    readTime: '6'
+  },
+  {
     slug: 'hampers-ramadan-klien-karyawan',
     metaTitle: 'Hampers Ramadan untuk Klien dan Karyawan di Awal Bulan Suci',
     title: 'Hampers Ramadan untuk Klien dan Karyawan di Awal Bulan Suci',

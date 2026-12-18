@@ -12,6 +12,7 @@ import ArticleHampersLebaran from '../../components/articles/ArticleHampersLebar
 import ArticleIsiHampersLebaran from '../../components/articles/ArticleIsiHampersLebaran.astro';
 import ArticleHampersLebaranPerusahaan from '../../components/articles/ArticleHampersLebaranPerusahaan.astro';
 import ArticleHampersRamadanKlienKaryawan from '../../components/articles/ArticleHampersRamadanKlienKaryawan.astro';
+import ArticleJadwalPesanHampersLebaranPerusahaan from '../../components/articles/ArticleJadwalPesanHampersLebaranPerusahaan.astro';
 import ArticleHampersLebaranMalang from '../../components/articles/ArticleHampersLebaranMalang.astro';
 import ArticlePanduanLengkapSouvenirPernikahan from '../../components/articles/ArticlePanduanLengkapSouvenirPernikahan.astro';
 import ArticleSouvenirPernikahanYangBerguna from '../../components/articles/ArticleSouvenirPernikahanYangBerguna.astro';
@@ -417,7 +418,11 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
       <p style="font-size:13px;color:var(--muted);margin-top:8px">Foto ilustrasi inspirasi hadiah Sekata.</p>
 
       <!-- DESKRIPSI PERTAMA -->
-      {a.slug === 'hampers-ramadan-klien-karyawan' ? (
+      {a.slug === 'jadwal-pesan-hampers-lebaran-perusahaan' ? (
+        <p class="first-desc-paragraph">
+          Susun jadwal pesan hampers Lebaran perusahaan dari brief, quotation, produksi, sampai kirim agar tiba sebelum cuti bersama. Cek timeline ini.
+        </p>
+      ) : a.slug === 'hampers-ramadan-klien-karyawan' ? (
         <p class="first-desc-paragraph">
           Hampers Ramadan adalah bingkisan yang dikirim perusahaan di awal bulan puasa sebagai sapaan kepada klien dan karyawan. Pilih isi yang berguna untuk sahur dan berbuka, tambahkan logo dan ucapan Ramadan, lalu pesan sebelum antrean produksi hampers Lebaran memuncak.
         </p>
@@ -514,7 +519,9 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
       )}
 
       <!-- ISI KONTEN LENGKAP -->
-      {a.slug === 'hampers-ramadan-klien-karyawan' ? (
+      {a.slug === 'jadwal-pesan-hampers-lebaran-perusahaan' ? (
+        <ArticleJadwalPesanHampersLebaranPerusahaan />
+      ) : a.slug === 'hampers-ramadan-klien-karyawan' ? (
         <ArticleHampersRamadanKlienKaryawan />
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <ArticlePanduanLengkapSouvenirPernikahan />
