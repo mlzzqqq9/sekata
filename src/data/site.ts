@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'hampers-ramadan-klien-karyawan',
+    metaTitle: 'Hampers Ramadan untuk Klien dan Karyawan di Awal Bulan Suci',
+    title: 'Hampers Ramadan untuk Klien dan Karyawan di Awal Bulan Suci',
+    category: 'Hampers Ramadan',
+    image: 'hampers-ramadan-klien-karyawan.webp',
+    excerpt: 'Susun hampers ramadan untuk klien dan karyawan di awal puasa. Pelajari isi sahur dan berbuka, lalu minta quotation Sekata via WhatsApp hari ini.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-18',
+    readTime: '6'
+  },
+  {
     slug: 'panduan-lengkap-souvenir-pernikahan',
     metaTitle: 'Panduan Lengkap Souvenir Pernikahan Modern 2026 | Sekata',
     title: 'Panduan Lengkap Souvenir Pernikahan Ide Jenis Anggaran dan Tips Memilih',

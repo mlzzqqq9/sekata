@@ -11,6 +11,7 @@ import ArticleSouvenirWeddingEmbossVsPrinting from '../../components/articles/Ar
 import ArticleHampersLebaran from '../../components/articles/ArticleHampersLebaran.astro';
 import ArticleIsiHampersLebaran from '../../components/articles/ArticleIsiHampersLebaran.astro';
 import ArticleHampersLebaranPerusahaan from '../../components/articles/ArticleHampersLebaranPerusahaan.astro';
+import ArticleHampersRamadanKlienKaryawan from '../../components/articles/ArticleHampersRamadanKlienKaryawan.astro';
 import ArticleHampersLebaranMalang from '../../components/articles/ArticleHampersLebaranMalang.astro';
 import ArticlePanduanLengkapSouvenirPernikahan from '../../components/articles/ArticlePanduanLengkapSouvenirPernikahan.astro';
 import ArticleSouvenirPernikahanYangBerguna from '../../components/articles/ArticleSouvenirPernikahanYangBerguna.astro';
@@ -416,7 +417,11 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
       <p style="font-size:13px;color:var(--muted);margin-top:8px">Foto ilustrasi inspirasi hadiah Sekata.</p>
 
       <!-- DESKRIPSI PERTAMA -->
-      {a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
+      {a.slug === 'hampers-ramadan-klien-karyawan' ? (
+        <p class="first-desc-paragraph">
+          Hampers Ramadan adalah bingkisan yang dikirim perusahaan di awal bulan puasa sebagai sapaan kepada klien dan karyawan. Pilih isi yang berguna untuk sahur dan berbuka, tambahkan logo dan ucapan Ramadan, lalu pesan sebelum antrean produksi hampers Lebaran memuncak.
+        </p>
+      ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <p class="first-desc-paragraph">
           Souvenir pernikahan adalah cinderamata yang diberikan kepada tamu undangan sebagai bentuk apresiasi atas kehadiran dan doa restu mereka. Pilihan souvenir yang tepat memadukan fungsi, desain yang berkesan, dan kesesuaian anggaran.
         </p>
@@ -509,7 +514,9 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
       )}
 
       <!-- ISI KONTEN LENGKAP -->
-      {a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
+      {a.slug === 'hampers-ramadan-klien-karyawan' ? (
+        <ArticleHampersRamadanKlienKaryawan />
+      ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <ArticlePanduanLengkapSouvenirPernikahan />
       ) : a.slug === 'souvenir-pernikahan-yang-berguna' ? (
         <ArticleSouvenirPernikahanYangBerguna />
