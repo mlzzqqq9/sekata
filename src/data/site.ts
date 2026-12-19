@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'apa-itu-hampers-korporat-beda-parcel',
+    metaTitle: 'Hampers Korporat Adalah Pengertian dan Bedanya dengan Parcel',
+    title: 'Hampers Korporat Adalah Pengertian dan Bedanya dengan Parcel',
+    category: 'Hampers Guide',
+    image: 'apa-itu-hampers-korporat-beda-parcel.webp',
+    excerpt: 'Pelajari pengertian hampers korporat dan bedanya dengan parcel biasa, lalu lihat komponen isi dan konsultasikan kebutuhan kantor ke tim Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-19',
+    readTime: '6'
+  },
+  {
     slug: 'jadwal-pesan-hampers-lebaran-perusahaan',
     metaTitle: 'Jadwal Pesan Hampers Lebaran Perusahaan untuk Tim Pengadaan',
     title: 'Jadwal Pesan Hampers Lebaran Perusahaan untuk Tim Pengadaan',

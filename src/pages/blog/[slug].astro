@@ -21,6 +21,7 @@ import ArticleTipsMemilihVendorSouvenirPernikahan from '../../components/article
 import ArticlePilihanHampersLebaranSesuaiAnggaran from '../../components/articles/ArticlePilihanHampersLebaranSesuaiAnggaran.astro';
 import ArticleHampersLebaranPerusahaanMalang from '../../components/articles/ArticleHampersLebaranPerusahaanMalang.astro';
 import ArticlePengirimanHampersLebaranMalangRaya from '../../components/articles/ArticlePengirimanHampersLebaranMalangRaya.astro';
+import ArticleApaItuHampersKorporatBedaParcel from '../../components/articles/ArticleApaItuHampersKorporatBedaParcel.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -426,6 +427,10 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Hampers Ramadan adalah bingkisan yang dikirim perusahaan di awal bulan puasa sebagai sapaan kepada klien dan karyawan. Pilih isi yang berguna untuk sahur dan berbuka, tambahkan logo dan ucapan Ramadan, lalu pesan sebelum antrean produksi hampers Lebaran memuncak.
         </p>
+      ) : a.slug === 'apa-itu-hampers-korporat-beda-parcel' ? (
+        <p class="first-desc-paragraph">
+          Hampers korporat adalah bingkisan perusahaan berisi beberapa barang yang dikurasi dan dikemas dalam satu wadah, sedangkan parcel umumnya merujuk pada keranjang makanan atau sembako yang dibungkus plastik tanpa kurasi tema tertentu.
+        </p>
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <p class="first-desc-paragraph">
           Souvenir pernikahan adalah cinderamata yang diberikan kepada tamu undangan sebagai bentuk apresiasi atas kehadiran dan doa restu mereka. Pilihan souvenir yang tepat memadukan fungsi, desain yang berkesan, dan kesesuaian anggaran.
@@ -523,6 +528,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleJadwalPesanHampersLebaranPerusahaan />
       ) : a.slug === 'hampers-ramadan-klien-karyawan' ? (
         <ArticleHampersRamadanKlienKaryawan />
+      ) : a.slug === 'apa-itu-hampers-korporat-beda-parcel' ? (
+        <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <ArticlePanduanLengkapSouvenirPernikahan />
       ) : a.slug === 'souvenir-pernikahan-yang-berguna' ? (
