@@ -1681,3 +1681,94 @@ articleSchemas['souvenir-wedding-aesthetic'] = articleSchemas['desain-souvenir-w
 articleSchemas['souvenir-wedding-earth-tone'] = articleSchemas['warna-souvenir-wedding-earth-tone'];
 articleSchemas['souvenir-wedding-emboss-vs-printing'] = articleSchemas['emboss-vs-printing-souvenir-wedding'];
 articleSchemas['hampers-lebaran'] = articleSchemas['panduan-memilih-hampers-lebaran'];
+
+
+articleSchemas['box-hampers-premium-perusahaan'] = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://sekata.web.id/blog/box-hampers-premium-perusahaan/#article',
+      'headline': 'Box Hampers Premium Perusahaan dan Pilihan Kemasan Terbaik',
+      'description': 'Box hampers premium perusahaan tersedia dalam hardbox magnetik, semi hardbox, sliding kraft, dan besek bambu. Bandingkan kekuatan dan biayanya.',
+      'image': ['https://sekata.web.id/images/box-hampers-premium-perusahaan.webp'],
+      'inLanguage': 'id-ID',
+      'mainEntityOfPage': { '@id': 'https://sekata.web.id/blog/box-hampers-premium-perusahaan/#webpage' },
+      'datePublished': '2026-12-21T08:00:00+07:00',
+      'dateModified': '2026-12-21T08:00:00+07:00',
+      'author': author,
+      'publisher': publisher,
+      'keywords': 'hamper box, box hampers, kotak hampers, gift box, kemasan hampers custom logo'
+    },
+    {
+      '@type': 'ItemList',
+      '@id': 'https://sekata.web.id/blog/box-hampers-premium-perusahaan/#itemlist',
+      'name': 'Lima jenis kemasan hampers korporat',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Hardbox magnetik rigid dengan busa spon presisi' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Semi-hardbox' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Sliding box kraft' },
+        { '@type': 'ListItem', 'position': 4, 'name': 'Besek bambu modern' },
+        { '@type': 'ListItem', 'position': 5, 'name': 'Reusable totebag' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://sekata.web.id/blog/box-hampers-premium-perusahaan/#faq',
+      'mainEntity': [
+        { '@type': 'Question', 'name': 'Apa itu box hampers dan apa saja jenisnya?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Box hampers adalah kemasan yang membungkus beberapa item hadiah terkurasi dalam satu wadah. Jenisnya mencakup hardbox magnetik rigid, semi-hardbox, sliding box kraft, besek bambu modern, dan reusable totebag, masing-masing dengan kekuatan dan kesan premium yang berbeda.' } },
+        { '@type': 'Question', 'name': 'Berapa kisaran harga kotak hampers per jenis?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Harga tiap jenis kemasan berbeda tergantung material, ukuran, dan teknik branding yang dipilih. Sampaikan jumlah pesanan, ukuran box, dan opsi branding kepada tim Sekata agar rincian harga dapat disusun dalam satu quotation resmi.' } },
+        { '@type': 'Question', 'name': 'Box hampers mana yang paling aman untuk pengiriman antarpulau?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Hardbox magnetik rigid dengan bantalan busa presisi paling disarankan untuk pengiriman antarpulau, terutama bila isinya barang mudah pecah seperti keramik. Tambahkan penanda fragile pada kardus luar dan konfirmasikan jasa ekspedisi yang terbiasa menangani barang rapuh.' } },
+        { '@type': 'Question', 'name': 'Apakah box hampers bisa dicetak logo atau diberi sleeve custom?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Bisa. Logo dapat diterapkan melalui sleeve custom brand, hot-stamping di tutup box, atau kombinasi segel wax dengan kartu ucapan. Kirim file logo format vektor melalui konsultasi WhatsApp agar tim dapat menyiapkan mockup sebelum produksi massal dimulai.' } },
+        { '@type': 'Question', 'name': 'Apa saja isi gift box yang pas untuk masing-masing jenis kemasan?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Hardbox magnetik cocok untuk barang pecah seperti keramik dan kaca. Semi-hardbox dan sliding box kraft cocok untuk kudapan kering dan barang ringan. Besek bambu modern cocok untuk tema Nusantara, sementara reusable totebag cocok untuk isi kain atau barang ringan lain.' } }
+      ]
+    }
+  ]
+};
+
+articleSchemas['ide-hampers-lebaran-unik-klien-korporat'] = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-unik-klien-korporat/#article',
+      'headline': 'Ide Hampers Lebaran Unik untuk Klien Korporat Selain Makanan',
+      'description': 'Ide hampers lebaran unik untuk klien korporat selain makanan ada sembilan kurasi tetap dipakai. Pilih sesuai profil klien lalu konsultasikan.',
+      'image': ['https://sekata.web.id/images/ide-hampers-lebaran-unik-klien-korporat.webp'],
+      'inLanguage': 'id-ID',
+      'mainEntityOfPage': { '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-unik-klien-korporat/#webpage' },
+      'datePublished': '2026-12-21T09:00:00+07:00',
+      'dateModified': '2026-12-21T09:00:00+07:00',
+      'author': author,
+      'publisher': publisher,
+      'keywords': 'hampers lebaran unik, ide hampers lebaran selain makanan, hampers unik, hampers lebaran non makanan'
+    },
+    {
+      '@type': 'ItemList',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-unik-klien-korporat/#itemlist',
+      'name': '9 ide hampers Lebaran non-makanan',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Botanical Glass & Treats' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jasmine Mug & Cookies' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Samica Ceramic Duo' },
+        { '@type': 'ListItem', 'position': 4, 'name': 'Eid Everyday Totebag' },
+        { '@type': 'ListItem', 'position': 5, 'name': 'Tumbler grafir nama klien' },
+        { '@type': 'ListItem', 'position': 6, 'name': 'Pouch monogram kanvas-kulit' },
+        { '@type': 'ListItem', 'position': 7, 'name': 'Lilin aromaterapi dalam wadah keramik' },
+        { '@type': 'ListItem', 'position': 8, 'name': 'Card holder deboss' },
+        { '@type': 'ListItem', 'position': 9, 'name': 'Tasbih digital untuk klien Muslim' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-unik-klien-korporat/#faq',
+      'mainEntity': [
+        { '@type': 'Question', 'name': 'Apa saja ide hampers Lebaran selain makanan dan sembako?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ide hampers non-makanan mencakup gift set keramik seperti Samica Ceramic Duo, totebag kanvas seperti Eid Everyday Totebag, tumbler grafir nama, pouch monogram kanvas-kulit, lilin aromaterapi, card holder deboss, dan tasbih digital. Semua item ini tetap berguna lama setelah Lebaran usai.' } },
+        { '@type': 'Question', 'name': 'Item apa yang membuat hampers Lebaran klien terasa personal?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Personalisasi muncul dari detail kecil seperti tumbler digrafir nama klien, pouch dengan monogram inisial, atau hangtag bertuliskan nama penerima pada kemasan, yang terasa lebih personal dibanding logo besar perusahaan di permukaan item utama.' } },
+        { '@type': 'Question', 'name': 'Bagaimana menambahkan logo perusahaan tanpa membuat hampers terlihat seperti barang promosi?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Tempatkan logo pada kemasan luar lewat hardbox deboss foil emas, atau pada aksesori kecil seperti hangtag dan kartu ucapan, bukan pada permukaan item utama, sehingga hampers tetap terasa seperti hadiah personal.' } },
+        { '@type': 'Question', 'name': 'Apakah keramik dan kaca aman dikirim sebagai hampers ke luar kota?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Aman, selama dikemas dalam hardbox dengan bantalan busa presisi yang mengikuti bentuk item keramik atau kaca, diberi penanda fragile, dan dikirim lewat ekspedisi yang terbiasa menangani barang mudah pecah.' } },
+        { '@type': 'Question', 'name': 'Berapa kisaran anggaran hampers unik per klien?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Anggaran bervariasi tergantung jenis item dan teknik branding yang dipilih. Sampaikan jumlah penerima, profil klien, dan anggaran per paket kepada tim Sekata agar rincian harga dapat disusun dalam satu quotation resmi.' } }
+      ]
+    }
+  ]
+};

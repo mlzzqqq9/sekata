@@ -416,6 +416,30 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'ide-hampers-lebaran-unik-klien-korporat',
+    metaTitle: 'Ide Hampers Lebaran Unik untuk Klien Korporat Selain Makanan',
+    title: 'Ide Hampers Lebaran Unik untuk Klien Korporat Selain Makanan',
+    category: 'Hampers Lebaran',
+    image: 'ide-hampers-lebaran-unik-klien-korporat.webp',
+    excerpt: 'Ide hampers lebaran unik untuk klien korporat selain makanan ada sembilan kurasi tetap dipakai. Pilih sesuai profil klien lalu konsultasikan.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-21',
+    readTime: '7'
+  },
+  {
+    slug: 'box-hampers-premium-perusahaan',
+    metaTitle: 'Box Hampers Premium Perusahaan dan Pilihan Kemasan Terbaik',
+    title: 'Box Hampers Premium Perusahaan dan Pilihan Kemasan Terbaik',
+    category: 'Hampers Guide',
+    image: 'box-hampers-premium-perusahaan.webp',
+    excerpt: 'Box hampers premium perusahaan tersedia dalam hardbox magnetik, semi hardbox, sliding kraft, dan besek bambu. Bandingkan kekuatan dan biayanya.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-21',
+    readTime: '7'
+  },
+  {
     slug: 'apa-itu-hampers-korporat-beda-parcel',
     metaTitle: 'Hampers Korporat Adalah Pengertian dan Bedanya dengan Parcel',
     title: 'Hampers Korporat Adalah Pengertian dan Bedanya dengan Parcel',

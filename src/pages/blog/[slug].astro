@@ -22,6 +22,8 @@ import ArticlePilihanHampersLebaranSesuaiAnggaran from '../../components/article
 import ArticleHampersLebaranPerusahaanMalang from '../../components/articles/ArticleHampersLebaranPerusahaanMalang.astro';
 import ArticlePengirimanHampersLebaranMalangRaya from '../../components/articles/ArticlePengirimanHampersLebaranMalangRaya.astro';
 import ArticleApaItuHampersKorporatBedaParcel from '../../components/articles/ArticleApaItuHampersKorporatBedaParcel.astro';
+import ArticleBoxHampersPremiumPerusahaan from '../../components/articles/ArticleBoxHampersPremiumPerusahaan.astro';
+import ArticleIdeHampersLebaranUnikKlienKorporat from '../../components/articles/ArticleIdeHampersLebaranUnikKlienKorporat.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -431,6 +433,14 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Hampers korporat adalah bingkisan perusahaan berisi beberapa barang yang dikurasi dan dikemas dalam satu wadah, sedangkan parcel umumnya merujuk pada keranjang makanan atau sembako yang dibungkus plastik tanpa kurasi tema tertentu.
         </p>
+      ) : a.slug === 'box-hampers-premium-perusahaan' ? (
+        <p class="first-desc-paragraph">
+          Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
+        </p>
+      ) : a.slug === 'ide-hampers-lebaran-unik-klien-korporat' ? (
+        <p class="first-desc-paragraph">
+          Ide hampers Lebaran unik untuk klien korporat selain makanan mencakup sembilan kurasi yang tetap dipakai setelah Lebaran, mulai dari gift set keramik, totebag kanvas, tumbler grafir, hingga tasbih digital, dengan sentuhan brand yang halus.
+        </p>
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <p class="first-desc-paragraph">
           Souvenir pernikahan adalah cinderamata yang diberikan kepada tamu undangan sebagai bentuk apresiasi atas kehadiran dan doa restu mereka. Pilihan souvenir yang tepat memadukan fungsi, desain yang berkesan, dan kesesuaian anggaran.
@@ -530,6 +540,10 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleHampersRamadanKlienKaryawan />
       ) : a.slug === 'apa-itu-hampers-korporat-beda-parcel' ? (
         <ArticleApaItuHampersKorporatBedaParcel />
+      ) : a.slug === 'box-hampers-premium-perusahaan' ? (
+        <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'ide-hampers-lebaran-unik-klien-korporat' ? (
+        <ArticleIdeHampersLebaranUnikKlienKorporat />
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (
         <ArticlePanduanLengkapSouvenirPernikahan />
       ) : a.slug === 'souvenir-pernikahan-yang-berguna' ? (
