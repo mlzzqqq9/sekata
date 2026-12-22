@@ -416,6 +416,30 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'perbandingan-paket-hampers-lebaran-sekata',
+    metaTitle: 'Paket Hampers Lebaran Perusahaan Sekata Pilihan Lengkap',
+    title: 'Paket Hampers Lebaran Perusahaan Sekata Pilihan Lengkap',
+    category: 'Hampers Lebaran',
+    image: 'perbandingan-paket-hampers-lebaran-sekata.webp',
+    excerpt: 'Paket hampers lebaran perusahaan Sekata ada empat pilihan dari Botanical Glass sampai Eid Totebag. Bandingkan lalu konsultasi gratis sekarang.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-22',
+    readTime: '8'
+  },
+  {
+    slug: 'hampers-lebaran-kekinian-karyawan',
+    metaTitle: 'Hampers Lebaran Kekinian untuk Karyawan Muda Perusahaan',
+    title: 'Hampers Lebaran Kekinian untuk Karyawan Muda Perusahaan',
+    category: 'Hampers Lebaran',
+    image: 'hampers-lebaran-kekinian-karyawan.webp',
+    excerpt: 'Hampers lebaran kekinian untuk karyawan muda berisi tumbler dan totebag yang relevan dipakai harian. Lihat idenya, konsultasi gratis di Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-22',
+    readTime: '7'
+  },
+  {
     slug: 'ide-hampers-lebaran-unik-klien-korporat',
     metaTitle: 'Ide Hampers Lebaran Unik untuk Klien Korporat Selain Makanan',
     title: 'Ide Hampers Lebaran Unik untuk Klien Korporat Selain Makanan',

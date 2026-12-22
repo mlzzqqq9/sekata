@@ -24,6 +24,8 @@ import ArticlePengirimanHampersLebaranMalangRaya from '../../components/articles
 import ArticleApaItuHampersKorporatBedaParcel from '../../components/articles/ArticleApaItuHampersKorporatBedaParcel.astro';
 import ArticleBoxHampersPremiumPerusahaan from '../../components/articles/ArticleBoxHampersPremiumPerusahaan.astro';
 import ArticleIdeHampersLebaranUnikKlienKorporat from '../../components/articles/ArticleIdeHampersLebaranUnikKlienKorporat.astro';
+import ArticlePerbandinganPaketHampersLebaranSekata from '../../components/articles/ArticlePerbandinganPaketHampersLebaranSekata.astro';
+import ArticleHampersLebaranKekinianKaryawan from '../../components/articles/ArticleHampersLebaranKekinianKaryawan.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -437,6 +439,14 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (
+        <p class="first-desc-paragraph">
+          Paket hampers Lebaran perusahaan Sekata terdiri dari Botanical Glass & Treats, Jasmine Mug & Cookies, Samica Ceramic Duo, dan Eid Everyday Totebag, dengan kecocokan berbeda untuk klien, mitra, dan karyawan.
+        </p>
+      ) : a.slug === 'hampers-lebaran-kekinian-karyawan' ? (
+        <p class="first-desc-paragraph">
+          Hampers Lebaran kekinian untuk karyawan muda berisi barang fungsional yang dipakai ulang setiap hari, seperti tumbler stainless, totebag kanvas, dan pouch kerja, bukan sekadar kue kering atau sirup biasa.
+        </p>
       ) : a.slug === 'ide-hampers-lebaran-unik-klien-korporat' ? (
         <p class="first-desc-paragraph">
           Ide hampers Lebaran unik untuk klien korporat selain makanan mencakup sembilan kurasi yang tetap dipakai setelah Lebaran, mulai dari gift set keramik, totebag kanvas, tumbler grafir, hingga tasbih digital, dengan sentuhan brand yang halus.
@@ -542,6 +552,10 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (
+        <ArticlePerbandinganPaketHampersLebaranSekata />
+      ) : a.slug === 'hampers-lebaran-kekinian-karyawan' ? (
+        <ArticleHampersLebaranKekinianKaryawan />
       ) : a.slug === 'ide-hampers-lebaran-unik-klien-korporat' ? (
         <ArticleIdeHampersLebaranUnikKlienKorporat />
       ) : a.slug === 'panduan-lengkap-souvenir-pernikahan' ? (

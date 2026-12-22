@@ -1772,3 +1772,89 @@ articleSchemas['ide-hampers-lebaran-unik-klien-korporat'] = {
     }
   ]
 };
+
+articleSchemas['perbandingan-paket-hampers-lebaran-sekata'] = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://sekata.web.id/blog/perbandingan-paket-hampers-lebaran-sekata/#article',
+      'headline': 'Paket Hampers Lebaran Perusahaan Sekata Pilihan Lengkap',
+      'description': 'Paket hampers lebaran perusahaan Sekata ada empat pilihan dari Botanical Glass sampai Eid Totebag. Bandingkan lalu konsultasi gratis sekarang.',
+      'image': ['https://sekata.web.id/images/perbandingan-paket-hampers-lebaran-sekata.webp'],
+      'inLanguage': 'id-ID',
+      'mainEntityOfPage': { '@id': 'https://sekata.web.id/blog/perbandingan-paket-hampers-lebaran-sekata/#webpage' },
+      'datePublished': '2026-12-22T09:00:00+07:00',
+      'dateModified': '2026-12-22T09:00:00+07:00',
+      'author': author,
+      'publisher': publisher,
+      'keywords': 'paket hampers lebaran, macam-macam paket lebaran, hampers lebaran apa saja isinya, kotak hampers lebaran, paket hampers lebaran custom logo'
+    },
+    {
+      '@type': 'ItemList',
+      '@id': 'https://sekata.web.id/blog/perbandingan-paket-hampers-lebaran-sekata/#itemlist',
+      'name': 'Empat paket hampers Lebaran Sekata',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Botanical Glass & Treats' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jasmine Mug & Cookies' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Samica Ceramic Duo' },
+        { '@type': 'ListItem', 'position': 4, 'name': 'Eid Everyday Totebag' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://sekata.web.id/blog/perbandingan-paket-hampers-lebaran-sekata/#faq',
+      'mainEntity': [
+        { '@type': 'Question', 'name': 'Apa isi masing-masing paket hampers Lebaran Sekata?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Botanical Glass & Treats berisi gelas kaca dan kudapan, Jasmine Mug & Cookies berisi mug keramik dan kue kering, Samica Ceramic Duo berisi dua keramik stoneware, sedangkan Eid Everyday Totebag berisi totebag kanvas fungsional. Setiap paket dapat dilihat detailnya di halaman masing-masing.' } },
+        { '@type': 'Question', 'name': 'Paket mana yang paling aman dikirim ke luar pulau?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Eid Everyday Totebag paling aman dikirim ke luar pulau karena berbahan kanvas yang tidak mudah pecah, sedangkan Botanical Glass & Treats dan Samica Ceramic Duo memerlukan kemasan hardbox dengan bantalan busa presisi agar barang keramik dan kaca tiba dengan selamat.' } },
+        { '@type': 'Question', 'name': 'Paket mana yang paling cocok untuk karyawan dalam jumlah besar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Eid Everyday Totebag dan Jasmine Mug & Cookies umumnya paling cocok untuk karyawan dalam jumlah besar karena harga per pcs lebih terjangkau dan proses produksinya lebih cepat dibanding paket berbahan keramik ganda seperti Samica Ceramic Duo.' } },
+        { '@type': 'Question', 'name': 'Apakah isi paket bisa dicampur atau ditambah item custom?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Isi paket bisa dicampur atau ditambah item custom, misalnya menambahkan pouch monogram atau kartu ucapan khusus ke dalam Jasmine Mug & Cookies. Sampaikan kombinasi yang diinginkan saat konsultasi agar tim dapat menghitung biaya tambahan dan waktu produksinya.' } },
+        { '@type': 'Question', 'name': 'Apakah semua paket bisa diberi logo perusahaan?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Semua paket bisa diberi logo perusahaan melalui sleeve custom brand, hot-stamping, atau kartu ucapan bertanda tangan direksi. Kirim file logo format vektor saat konsultasi WhatsApp agar tim dapat menyiapkan mockup sebelum produksi massal dimulai.' } },
+        { '@type': 'Question', 'name': 'Berapa minimal pemesanan untuk tiap paket?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Minimal pemesanan tiap paket berbeda tergantung jenis dan kompleksitas isi, dengan Eid Everyday Totebag umumnya memiliki MOQ paling rendah. Sampaikan jumlah penerima dan paket yang diminati ke tim Sekata agar MOQ dan harga resmi dapat disampaikan lewat quotation.' } }
+      ]
+    }
+  ]
+};
+
+articleSchemas['hampers-lebaran-kekinian-karyawan'] = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://sekata.web.id/blog/hampers-lebaran-kekinian-karyawan/#article',
+      'headline': 'Hampers Lebaran Kekinian untuk Karyawan Muda Perusahaan',
+      'description': 'Hampers lebaran kekinian untuk karyawan muda berisi tumbler dan totebag yang relevan dipakai harian. Lihat idenya, konsultasi gratis di Sekata.',
+      'image': ['https://sekata.web.id/images/hampers-lebaran-kekinian-karyawan.webp'],
+      'inLanguage': 'id-ID',
+      'mainEntityOfPage': { '@id': 'https://sekata.web.id/blog/hampers-lebaran-kekinian-karyawan/#webpage' },
+      'datePublished': '2026-12-22T09:10:00+07:00',
+      'dateModified': '2026-12-22T09:10:00+07:00',
+      'author': author,
+      'publisher': publisher,
+      'keywords': 'hampers lebaran kekinian, hampers lebaran 2027, tas hampers lebaran, hampers lebaran sederhana, hampers karyawan muda'
+    },
+    {
+      '@type': 'ItemList',
+      '@id': 'https://sekata.web.id/blog/hampers-lebaran-kekinian-karyawan/#itemlist',
+      'name': 'Isi hampers kekinian untuk karyawan muda',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Tumbler stainless food-grade' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Eid Everyday Totebag' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Pouch kanvas untuk kerja hybrid' },
+        { '@type': 'ListItem', 'position': 4, 'name': 'Kue kering premium porsi personal' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://sekata.web.id/blog/hampers-lebaran-kekinian-karyawan/#faq',
+      'mainEntity': [
+        { '@type': 'Question', 'name': 'Hampers Lebaran kekinian biasanya berisi apa saja?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Hampers Lebaran kekinian biasanya berisi tumbler stainless food-grade, Eid Everyday Totebag berbahan kanvas, pouch kanvas untuk kerja hybrid, dan kue kering premium porsi personal. Kombinasi ini dipilih karena bisa dipakai ulang setiap hari, bukan sekadar dipajang lalu dilupakan setelah Lebaran selesai.' } },
+        { '@type': 'Question', 'name': 'Apa ide hampers Lebaran yang bermanfaat untuk karyawan muda?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ide hampers Lebaran yang bermanfaat untuk karyawan muda mengutamakan barang fungsional harian seperti totebag kanvas, tumbler, dan pouch kerja, dibanding sekadar kue kering atau sirup. Barang yang tetap dipakai setelah Lebaran membuat karyawan mengasosiasikan perusahaan dengan hal positif lebih lama.' } },
+        { '@type': 'Question', 'name': 'Apakah reusable totebag lebih disukai daripada kotak hampers?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Reusable totebag seperti Eid Everyday Totebag cenderung lebih disukai karyawan muda karena berfungsi ganda sebagai kemasan sekaligus tas harian, berbeda dari kotak hampers yang biasanya dibuang setelah isinya habis.' } },
+        { '@type': 'Question', 'name': 'Bagaimana membuat hampers karyawan terlihat estetik di media sosial?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Hampers karyawan terlihat estetik di media sosial dengan memperhatikan palet warna kemasan yang konsisten dengan identitas brand perusahaan, penataan isi yang rapi, serta kartu ucapan bertulisan tangan atau cetak dari direksi.' } },
+        { '@type': 'Question', 'name': 'Bagaimana menjaga keseragaman kualitas untuk ratusan karyawan?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Keseragaman kualitas untuk ratusan karyawan dijaga dengan memesan dalam satu batch produksi, memakai master sample sebagai acuan sebelum produksi massal, dan menunjuk satu kontak di perusahaan untuk approval mockup.' } },
+        { '@type': 'Question', 'name': 'Berapa anggaran wajar hampers karyawan per orang?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Anggaran hampers karyawan per orang bervariasi tergantung jumlah dan jenis item yang dipilih, mulai dari paket sederhana hingga gift set lengkap. Sampaikan jumlah karyawan dan kisaran anggaran ke tim Sekata agar rincian harga per paket dapat disusun dalam quotation resmi.' } }
+      ]
+    }
+  ]
+};
