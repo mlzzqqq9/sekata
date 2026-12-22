@@ -52,6 +52,16 @@ if (isRedirect && targetSlug) {
   return Astro.redirect(`/blog/${targetSlug}/`, 301);
 }
 
+const bulanIndo = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+function formatTanggalIndo(iso: string): string {
+  const parts = (iso || '').split('-');
+  if (parts.length !== 3) return iso;
+  const [y, m, d] = parts;
+  const mi = parseInt(m, 10) - 1;
+  if (!y || !d || mi < 0 || mi > 11) return iso;
+  return `${parseInt(d, 10)} ${bulanIndo[mi]} ${y}`;
+}
+
 const isWeddingCluster = [
   'panduan-lengkap-souvenir-pernikahan',
   'souvenir-pernikahan-yang-berguna',
@@ -403,9 +413,9 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
     <p>{a.excerpt}</p>
     <div class="article-meta">
       {isWeddingCluster ? (
-        <span>Ditulis oleh {authorDisplay} · Direview oleh {(a as any).reviewedBy || 'Editor Konten'} · {(a as any).dateModified || '2026-11-10'} · {readTime} menit baca</span>
+        <span>Ditulis oleh {authorDisplay} · Direview oleh {(a as any).reviewedBy || 'Editor Konten'} · {formatTanggalIndo((a as any).dateModified || '2026-11-10')} · {readTime} menit baca</span>
       ) : (
-        <span>Ditulis oleh <a href="/penulis/m-maulana-ishaq/">M. Maulana Ishaq</a> · 7 November 2026 · {readTime} menit baca</span>
+        <span>Ditulis oleh <a href="/penulis/m-maulana-ishaq/">M. Maulana Ishaq</a> · {formatTanggalIndo((a as any).dateModified || '2026-11-10')} · {readTime} menit baca</span>
       )}
     </div>
   </header>
@@ -663,7 +673,7 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
 
       <p style="font-size: 13.5px; color: var(--muted); margin-top: 14px;">
         {isWeddingCluster ? (
-          <>Penulis: <strong>{authorDisplay}</strong> · Direview oleh: <strong>{(a as any).reviewedBy || 'Editor Konten'}</strong> · Terakhir diperbarui: {(a as any).dateModified || '2026-11-10'}</>
+          <>Penulis: <strong>{authorDisplay}</strong> · Direview oleh: <strong>{(a as any).reviewedBy || 'Editor Konten'}</strong> · Terakhir diperbarui: {formatTanggalIndo((a as any).dateModified || '2026-11-10')}</>
         ) : (
           <>Penulis: <a href="/penulis/m-maulana-ishaq/">M. Maulana Ishaq</a></>
         )}
