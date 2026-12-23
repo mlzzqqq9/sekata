@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'contoh-hampers-idul-fitri-sesuai-jabatan',
+    metaTitle: 'Hamper Lebaran Perusahaan Sesuai Jabatan Direksi hingga Staf',
+    title: 'Hamper Lebaran Perusahaan Sesuai Jabatan Direksi hingga Staf',
+    category: 'Hampers Lebaran',
+    image: 'contoh-hampers-idul-fitri-sesuai-jabatan.webp',
+    excerpt: 'Hamper lebaran perusahaan sesuai jabatan, dari direksi, mitra, manajer, hingga staf. Lihat contoh isi tiap tingkat, lalu konsultasi di Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-23',
+    readTime: '7'
+  },
+  {
     slug: 'perbandingan-paket-hampers-lebaran-sekata',
     metaTitle: 'Paket Hampers Lebaran Perusahaan Sekata Pilihan Lengkap',
     title: 'Paket Hampers Lebaran Perusahaan Sekata Pilihan Lengkap',

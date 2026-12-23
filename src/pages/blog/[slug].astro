@@ -26,6 +26,7 @@ import ArticleBoxHampersPremiumPerusahaan from '../../components/articles/Articl
 import ArticleIdeHampersLebaranUnikKlienKorporat from '../../components/articles/ArticleIdeHampersLebaranUnikKlienKorporat.astro';
 import ArticlePerbandinganPaketHampersLebaranSekata from '../../components/articles/ArticlePerbandinganPaketHampersLebaranSekata.astro';
 import ArticleHampersLebaranKekinianKaryawan from '../../components/articles/ArticleHampersLebaranKekinianKaryawan.astro';
+import ArticleContohHampersIdulFitriSesuaiJabatan from '../../components/articles/ArticleContohHampersIdulFitriSesuaiJabatan.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -91,6 +92,15 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'contoh-hampers-idul-fitri-sesuai-jabatan': [
+    ['jawaban-cepat', 'Konsep hamper Lebaran bertingkat untuk perusahaan'],
+    ['contoh-per-tingkatan', 'Contoh hampers per tingkatan jabatan'],
+    ['konsistensi-brand', 'Menjaga konsistensi brand di semua tingkatan'],
+    ['daftar-penerima', 'Mengelola daftar penerima dan label pengiriman'],
+    ['template-brief', 'Template brief hampers bertingkat untuk dikirim ke Sekata'],
+    ['faq', 'Pertanyaan yang sering diajukan sekretaris dan tim GA'],
+    ['konsultasi', 'Diskusikan hampers bertingkat bersama Sekata'],
+  ],
   'panduan-lengkap-souvenir-pernikahan': [
     ['ringkasan-inti', 'Ringkasan Inti'],
     ['mengapa-souvenir-pernikahan-penting', 'Mengapa Souvenir Pernikahan Penting dalam Acara?'],
@@ -449,6 +459,10 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'contoh-hampers-idul-fitri-sesuai-jabatan' ? (
+        <p class="first-desc-paragraph">
+          Hamper Lebaran perusahaan yang pantas untuk tiap jabatan dibedakan dari isi dan tingkat personalisasinya, bukan dari kesungguhan ucapannya. Contohnya, Paket Bespoke Eksklusif untuk komisaris dan direksi, Samica Ceramic Duo untuk mitra strategis, Jasmine Mug &amp; Cookies untuk manajer, serta Eid Everyday Totebag untuk staf, semuanya dengan identitas brand yang sama.
+        </p>
       ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (
         <p class="first-desc-paragraph">
           Paket hampers Lebaran perusahaan Sekata terdiri dari Botanical Glass & Treats, Jasmine Mug & Cookies, Samica Ceramic Duo, dan Eid Everyday Totebag, dengan kecocokan berbeda untuk klien, mitra, dan karyawan.
@@ -562,6 +576,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'contoh-hampers-idul-fitri-sesuai-jabatan' ? (
+        <ArticleContohHampersIdulFitriSesuaiJabatan />
       ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (
         <ArticlePerbandinganPaketHampersLebaranSekata />
       ) : a.slug === 'hampers-lebaran-kekinian-karyawan' ? (

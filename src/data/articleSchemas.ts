@@ -1858,3 +1858,108 @@ articleSchemas['hampers-lebaran-kekinian-karyawan'] = {
     }
   ]
 };
+
+articleSchemas['contoh-hampers-idul-fitri-sesuai-jabatan'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/contoh-hampers-idul-fitri-sesuai-jabatan/#article",
+      "headline": "Hamper Lebaran Perusahaan Sesuai Jabatan Direksi hingga Staf",
+      "description": "Hamper lebaran perusahaan sesuai jabatan, dari direksi, mitra, manajer, hingga staf. Lihat contoh isi tiap tingkat, lalu konsultasi di Sekata.",
+      "image": [
+        "https://sekata.web.id/images/contoh-hampers-idul-fitri-sesuai-jabatan.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/contoh-hampers-idul-fitri-sesuai-jabatan/#webpage"
+      },
+      "datePublished": "2026-12-23T10:16:00+07:00",
+      "dateModified": "2026-12-23T10:16:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "hamper lebaran, contoh hampers idul fitri, macam-macam isi hampers, hampers lebaran apa saja, hampers sesuai jabatan, hampers bertingkat perusahaan"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://sekata.web.id/blog/contoh-hampers-idul-fitri-sesuai-jabatan/#itemlist",
+      "name": "Contoh hampers Idul Fitri per jabatan penerima",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Komisaris dan direksi: Paket Bespoke Eksklusif"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mitra strategis: Samica Ceramic Duo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Manajer: Jasmine Mug & Cookies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Staf: Eid Everyday Totebag"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/contoh-hampers-idul-fitri-sesuai-jabatan/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa contoh hampers Idul Fitri untuk direksi dan komisaris?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contoh hampers Idul Fitri untuk direksi dan komisaris adalah Paket Bespoke Eksklusif berisi pouch, agenda, pen, dan tumbler dalam hardbox magnetik berbusa presisi. Personalisasinya dapat berupa grafir laser logam, deboss, atau plat akrilik custom. Jumlah pesanannya fleksibel mulai 10 sampai 20 pcs, sehingga sesuai untuk daftar penerima yang terbatas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa contoh hampers untuk mitra bisnis dan vendor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Samica Ceramic Duo sesuai untuk mitra strategis karena berisi dua cangkir stoneware dan satu saucer dalam hardbox berhias foil emas. Untuk vendor dengan hubungan kerja rutin, Jasmine Mug & Cookies dapat menjadi pilihan yang lebih sederhana. Periksa kebijakan hadiah perusahaan penerima sebelum menetapkan isi, nilai, dan alamat pengirimannya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa contoh hampers untuk manajer dan staf?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Manajer dapat menerima Jasmine Mug & Cookies yang berisi cangkir keramik, teh melati, dan cookies dalam hardbox. Staf dapat menerima Eid Everyday Totebag berbahan kanvas 14oz yang tetap terpakai setelah hari raya. Minimum pesanannya masing-masing mulai 10 pcs dan 25 pcs menurut halaman produk Sekata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana menjaga kesan setara walau isi hampers berbeda tingkat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Samakan unsur yang pertama kali dilihat penerima, yaitu warna kemasan, posisi logo, motif kartu ucapan, dan waktu pengiriman. Tulis nama penerima dengan benar pada setiap hangtag, termasuk untuk staf. Perbedaan isi sebaiknya mengikuti konteks hubungan kerja, dan tidak perlu disebut sebagai kelas atau tingkatan pada kartu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah semua tingkatan bisa memakai kemasan dengan identitas brand yang sama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Logo perusahaan dapat diterapkan melalui deboss foil emas pada hardbox, kartu ucapan bermotif Idulfitri, dan hangtag nama penerima. Untuk Eid Everyday Totebag, nama atau logo instansi dapat disablon pada sisi belakang tas. Kirim panduan warna dan berkas logo sejak awal agar mockup setiap paket terlihat seragam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mengatur daftar penerima dan alamat dalam satu pesanan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan satu spreadsheet dengan kolom nama, jabatan, kategori paket, alamat, nomor kontak, dan kode label. Sekata melayani pengiriman ke banyak alamat, sehingga satu pesanan dapat dibagi ke kantor, cabang, atau rumah penerima. Tunjuk satu orang untuk mengunci data sebelum label dicetak agar perubahan tidak tercatat di dua tempat."
+          }
+        }
+      ]
+    }
+  ]
+};
