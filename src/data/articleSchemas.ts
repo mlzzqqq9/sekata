@@ -1963,3 +1963,48 @@ articleSchemas['contoh-hampers-idul-fitri-sesuai-jabatan'] = {
     }
   ]
 };
+
+articleSchemas['ide-hampers-lebaran-pelanggan-nasabah'] = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-pelanggan-nasabah/#article',
+      'headline': 'Ide Hampers Lebaran untuk Pelanggan dan Nasabah Perusahaan',
+      'description': 'Ide hampers lebaran untuk pelanggan dan nasabah, dari tumbler grafir nama sampai set keramik. Pilih sesuai segmen, lalu konsultasikan ke Sekata.',
+      'image': ['https://sekata.web.id/images/ide-hampers-lebaran-pelanggan-nasabah.webp'],
+      'inLanguage': 'id-ID',
+      'mainEntityOfPage': { '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-pelanggan-nasabah/#webpage' },
+      'datePublished': '2026-12-23T10:17:00+07:00',
+      'dateModified': '2026-12-23T10:17:00+07:00',
+      'author': author,
+      'publisher': publisher,
+      'keywords': 'ide hampers lebaran, ide THR lebaran untuk pelanggan, ide hampers lebaran selain sembako, macam-macam isi hampers, hampers nasabah, hampers pelanggan setia'
+    },
+    {
+      '@type': 'ItemList',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-pelanggan-nasabah/#itemlist',
+      'name': 'Ide hampers Lebaran untuk pelanggan dan nasabah',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Samica Ceramic Duo' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Tumbler grafir dan pouch monogram' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Botanical Glass & Treats' },
+        { '@type': 'ListItem', 'position': 4, 'name': 'Hampers kudapan untuk dinikmati bersama' },
+        { '@type': 'ListItem', 'position': 5, 'name': 'Jasmine Mug & Cookies' },
+        { '@type': 'ListItem', 'position': 6, 'name': 'Eid Everyday Totebag' }
+      ]
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://sekata.web.id/blog/ide-hampers-lebaran-pelanggan-nasabah/#faq',
+      'mainEntity': [
+        { '@type': 'Question', 'name': 'Apa saja ide THR atau hampers Lebaran yang cocok untuk pelanggan?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ide yang cocok meliputi tumbler grafir nama, set gelas dan matcha, cangkir keramik dengan teh melati, set keramik berpasangan, totebag kanvas, serta pouch monogram. Pilih satu barang utama yang berguna, lalu tambahkan kue kering atau kartu ucapan. Hampers lebih mudah dipersonalisasi dibanding bingkisan yang isinya sama untuk semua orang.' } },
+        { '@type': 'Question', 'name': 'Apa ide hampers Lebaran selain sembako untuk nasabah?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Nasabah dapat menerima sajadah travel, reed diffuser, lilin aromaterapi, tumbler grafir, pouch kulit monogram, atau set keramik. Semua pilihan tersebut dapat dikonsultasikan sebagai isi hampers Sekata. Utamakan barang yang netral, mudah dipakai, dan tidak bergantung pada ukuran tubuh, terutama jika profil pribadi nasabah belum diketahui secara lengkap.' } },
+        { '@type': 'Question', 'name': 'Bagaimana membagi tingkatan hampers untuk pelanggan reguler dan prioritas?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Tetapkan kriteria tertulis lebih dulu, misalnya lama hubungan, nilai transaksi, atau peran dalam kerja sama. Setelah itu, bedakan tingkat melalui isi utama, jenis kemasan, dan personalisasi. Pertahankan kualitas dasar serta nada ucapan yang sama agar pelanggan reguler tetap merasa dihargai, bukan sekadar menerima versi yang dikurangi.' } },
+        { '@type': 'Question', 'name': 'Apakah hampers pelanggan perlu dilengkapi kartu ucapan personal?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Perlu, karena kartu menjelaskan pengirim dan alasan apresiasi diberikan. Tuliskan nama penerima, ucapan terima kasih yang spesifik, salam Idulfitri, serta nama pimpinan atau relationship manager. Hindari menampilkan nomor rekening, nilai transaksi, atau informasi akun pada kartu karena paket dapat diterima atau dibuka oleh orang lain.' } },
+        { '@type': 'Question', 'name': 'Bagaimana mengirim hampers ke ratusan alamat pelanggan berbeda?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Gunakan satu berkas alamat dengan kolom nama, telepon, alamat lengkap, kode pos, jenis paket, dan catatan penerima. Verifikasi data sebelum produksi selesai, lalu kunci perubahan pada tanggal yang disepakati. Sekata melayani pengiriman ke banyak alamat, sehingga daftar final dapat dibahas bersama jumlah paket dan jadwal distribusi.' } },
+        { '@type': 'Question', 'name': 'Bagaimana mengukur dampak hampers terhadap loyalitas pelanggan?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Catat paket yang diterima, balasan pelanggan, pertemuan lanjutan, dan transaksi ulang dalam periode yang sama. Bandingkan dengan kondisi sebelum pengiriman atau kelompok pelanggan serupa. Hasilnya menunjukkan indikasi, bukan bukti tunggal, karena loyalitas juga dipengaruhi kualitas produk, layanan, harga, dan hubungan sehari-hari dengan tim perusahaan Anda.' } }
+      ]
+    }
+  ]
+};

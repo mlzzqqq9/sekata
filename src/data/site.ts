@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'ide-hampers-lebaran-pelanggan-nasabah',
+    metaTitle: 'Ide Hampers Lebaran untuk Pelanggan dan Nasabah Perusahaan',
+    title: 'Ide Hampers Lebaran untuk Pelanggan dan Nasabah Perusahaan',
+    category: 'Hampers Lebaran',
+    image: 'ide-hampers-lebaran-pelanggan-nasabah.webp',
+    excerpt: 'Ide hampers lebaran untuk pelanggan dan nasabah, dari tumbler grafir nama sampai set keramik. Pilih sesuai segmen, lalu konsultasikan ke Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-23',
+    readTime: '7'
+  },
+  {
     slug: 'contoh-hampers-idul-fitri-sesuai-jabatan',
     metaTitle: 'Hamper Lebaran Perusahaan Sesuai Jabatan Direksi hingga Staf',
     title: 'Hamper Lebaran Perusahaan Sesuai Jabatan Direksi hingga Staf',

@@ -26,6 +26,7 @@ import ArticleBoxHampersPremiumPerusahaan from '../../components/articles/Articl
 import ArticleIdeHampersLebaranUnikKlienKorporat from '../../components/articles/ArticleIdeHampersLebaranUnikKlienKorporat.astro';
 import ArticlePerbandinganPaketHampersLebaranSekata from '../../components/articles/ArticlePerbandinganPaketHampersLebaranSekata.astro';
 import ArticleHampersLebaranKekinianKaryawan from '../../components/articles/ArticleHampersLebaranKekinianKaryawan.astro';
+import ArticleIdeHampersLebaranPelangganNasabah from '../../components/articles/ArticleIdeHampersLebaranPelangganNasabah.astro';
 import ArticleContohHampersIdulFitriSesuaiJabatan from '../../components/articles/ArticleContohHampersIdulFitriSesuaiJabatan.astro';
 
 export function getStaticPaths() {
@@ -467,6 +468,10 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Paket hampers Lebaran perusahaan Sekata terdiri dari Botanical Glass & Treats, Jasmine Mug & Cookies, Samica Ceramic Duo, dan Eid Everyday Totebag, dengan kecocokan berbeda untuk klien, mitra, dan karyawan.
         </p>
+      ) : a.slug === 'ide-hampers-lebaran-pelanggan-nasabah' ? (
+        <p class="first-desc-paragraph">
+          Ide hampers Lebaran yang cocok untuk pelanggan atau nasabah setia adalah barang fungsional yang dipersonalisasi, seperti tumbler grafir nama, set keramik, tas kanvas, atau pouch monogram, dipadukan kue kering dan kartu ucapan. Sesuaikan isi dengan segmen penerima, lalu pastikan alamat dan jadwal kirim sudah terverifikasi.
+        </p>
       ) : a.slug === 'hampers-lebaran-kekinian-karyawan' ? (
         <p class="first-desc-paragraph">
           Hampers Lebaran kekinian untuk karyawan muda berisi barang fungsional yang dipakai ulang setiap hari, seperti tumbler stainless, totebag kanvas, dan pouch kerja, bukan sekadar kue kering atau sirup biasa.
@@ -580,6 +585,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleContohHampersIdulFitriSesuaiJabatan />
       ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (
         <ArticlePerbandinganPaketHampersLebaranSekata />
+      ) : a.slug === 'ide-hampers-lebaran-pelanggan-nasabah' ? (
+        <ArticleIdeHampersLebaranPelangganNasabah />
       ) : a.slug === 'hampers-lebaran-kekinian-karyawan' ? (
         <ArticleHampersLebaranKekinianKaryawan />
       ) : a.slug === 'ide-hampers-lebaran-unik-klien-korporat' ? (
