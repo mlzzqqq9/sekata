@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import { articles, wa } from '../../data/site';
 import { articleSchemas } from '../../data/articleSchemas';
+import ReadableProse from '../../components/ReadableProse.astro';
 import ArticlePanduanSouvenirPernikahan from '../../components/articles/ArticlePanduanSouvenirPernikahan.astro';
 import ArticleSouvenirPernikahanFungsional from '../../components/articles/ArticleSouvenirPernikahanFungsional.astro';
 import ArticleSouvenirWeddingAesthetic from '../../components/articles/ArticleSouvenirWeddingAesthetic.astro';
@@ -444,6 +445,7 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
       <p style="font-size:13px;color:var(--muted);margin-top:8px">Foto ilustrasi inspirasi hadiah Sekata.</p>
 
       <!-- DESKRIPSI PERTAMA -->
+      <ReadableProse>
       {a.slug === 'jadwal-pesan-hampers-lebaran-perusahaan' ? (
         <p class="first-desc-paragraph">
           Susun jadwal pesan hampers Lebaran perusahaan dari brief, quotation, produksi, sampai kirim agar tiba sebelum cuti bersama. Cek timeline ini.
@@ -683,6 +685,7 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
           </p>
         </>
       )}
+      </ReadableProse>
 
       <!-- KOTAK KONSULTASI AKHIR ARTIKEL -->
       <div class="detail-list" style="margin-top: 36px;">

@@ -1,0 +1,6 @@
+---
+// Paragraf artikel turun ke baris baru tiap 1-2 kalimat supaya enak dibaca di HP maupun desktop.
+import { chunkParagraphs } from '../readable';
+const html = await Astro.slots.render('default');
+---
+<Fragment set:html={chunkParagraphs(html)} />

@@ -4254,3 +4254,11 @@ dialog textarea {
     font-size: 9.5px;
   }
 }
+
+/* Paragraf artikel turun ke baris baru tiap 1-2 kalimat */
+.para-chunk {
+  display: block;
+}
+.para-chunk + .para-chunk {
+  margin-top: 0.7em;
+}
