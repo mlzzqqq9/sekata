@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'pengadaan-hampers-lebaran-ratusan-karyawan',
+    metaTitle: 'Hampers Lebaran Perusahaan untuk Ratusan Karyawan dan Cabang',
+    title: 'Hampers Lebaran Perusahaan untuk Ratusan Karyawan dan Cabang',
+    category: 'Corporate Gifting',
+    image: 'pengadaan-hampers-lebaran-ratusan-karyawan.webp',
+    excerpt: 'Hampers Lebaran perusahaan untuk ratusan karyawan butuh data rapi, kuota cadangan, dan jadwal kirim per cabang. Ikuti lima tahap dari Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-24',
+    readTime: '8'
+  },
+  {
     slug: 'hampers-terdekat-malang-perusahaan',
     metaTitle: 'Hampers Terdekat di Malang untuk Kebutuhan Perusahaan Anda',
     title: 'Hampers Terdekat di Malang untuk Kebutuhan Perusahaan Anda',

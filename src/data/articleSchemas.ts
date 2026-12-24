@@ -2112,3 +2112,124 @@ articleSchemas['hampers-terdekat-malang-perusahaan'] = {
     }
   ]
 };
+
+articleSchemas['pengadaan-hampers-lebaran-ratusan-karyawan'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#article",
+      "headline": "Hampers Lebaran Perusahaan untuk Ratusan Karyawan dan Cabang",
+      "description": "Hampers Lebaran perusahaan untuk ratusan karyawan butuh data rapi, kuota cadangan, dan jadwal kirim per cabang. Ikuti lima tahap dari Sekata.",
+      "image": [
+        "https://sekata.web.id/images/pengadaan-hampers-lebaran-ratusan-karyawan.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#webpage"
+      },
+      "datePublished": "2026-12-24T09:20:00+07:00",
+      "dateModified": "2026-12-24T09:20:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "hampers lebaran perusahaan, ide hampers lebaran untuk karyawan, hampers lebaran karyawan, pengadaan hampers karyawan, hampers lebaran perusahaan custom logo, distribusi hampers per cabang, nama parcel lebaran yang bagus"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#howto",
+      "name": "Lima tahap pengadaan hampers Lebaran untuk ratusan karyawan",
+      "description": "Langkah HRD mengadakan hampers Lebaran karyawan dari pendataan hingga distribusi per cabang.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Data penerima",
+          "text": "Tarik data karyawan aktif, kelompokkan per cabang, konfirmasi alamat dan PIC, lalu kunci daftar final.",
+          "url": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#tahap-1-pendataan"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Tentukan paket dan anggaran",
+          "text": "Pilih isi hampers, tetapkan pagu per paket, dan tambahkan kuota cadangan 3 sampai 5 persen.",
+          "url": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#tahap-2-paket-anggaran"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Selesaikan dokumen",
+          "text": "Periksa quotation, terbitkan PO, setujui desain, lalu bayar DP 50 persen.",
+          "url": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#tahap-3-dokumen"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Periksa produksi",
+          "text": "Setujui master sample dan lakukan QC pada isi, logo, box, serta label cabang.",
+          "url": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#tahap-4-produksi"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Kirim per cabang",
+          "text": "Kirim tujuan terjauh lebih dahulu dengan master box berlabel dan minta bukti terima dari PIC.",
+          "url": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#tahap-5-distribusi"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/pengadaan-hampers-lebaran-ratusan-karyawan/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa ide hampers Lebaran untuk karyawan dalam jumlah besar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih isi yang berguna, mudah dikemas, dan tidak bergantung pada ukuran badan. Contohnya tote bag, mug, tumbler, dan kue kering. Gunakan satu desain untuk semua cabang agar pemeriksaan lebih mudah. Personalisasi dapat diletakkan pada kartu ucapan atau hangtag nama. Periksa pula masa simpan makanan sebelum menentukan tanggal kirim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa kuota cadangan hampers karyawan yang perlu disiapkan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siapkan cadangan 3 sampai 5 persen dari jumlah penerima. Rentang ini merupakan acuan perencanaan, bukan ketentuan baku. Cadangan dipakai untuk karyawan baru, salah data, atau paket rusak. Untuk 600 penerima, cadangannya berkisar 18 sampai 30 paket. Simpan sebagian besar cadangan di kantor pusat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mengirim hampers ke kantor cabang luar pulau?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kirim cabang luar pulau lebih dahulu karena perjalanannya lebih panjang. Kelompokkan paket per cabang di dalam master box berlabel. Sekata menambahkan packing kayu untuk pengiriman antarpulau. Asuransi pengiriman juga dapat dipilih. Tunjuk satu penerima di setiap cabang untuk menghitung dan memeriksa paket."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dokumen apa yang dibutuhkan bagian keuangan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bagian keuangan umumnya memerlukan quotation, purchase order, invoice, dan kwitansi. Faktur pajak ditambahkan bila diperlukan. Sekata dapat menyiapkan dokumen penawaran dan penagihan tersebut. Sampaikan nama badan usaha, NPWP, serta alamat penagihan sejak awal. Cocokkan jumlah pada semua dokumen sebelum pembayaran."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hampers Lebaran dapat menggantikan THR karyawan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak. Permenaker Nomor 6 Tahun 2016 mengatur THR diberikan dalam bentuk uang rupiah. Pembayarannya paling lambat tujuh hari sebelum hari raya keagamaan. Hampers sebaiknya diposisikan sebagai apresiasi tambahan. Pisahkan anggaran, jadwal, dan komunikasinya agar karyawan tidak keliru memahami maksud perusahaan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana memastikan kualitas setiap paket hampers sama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setujui satu master sample sebagai acuan produksi. Master sample adalah contoh lengkap yang memuat isi, box, pita, dan kartu. Tim kemudian memeriksa jumlah isi, posisi logo, dan kebersihan setiap paket. Saat barang tiba, cabang mencocokkannya dengan foto master sample dan daftar isi."
+          }
+        }
+      ]
+    }
+  ]
+};

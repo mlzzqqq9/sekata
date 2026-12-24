@@ -30,6 +30,7 @@ import ArticleHampersLebaranKekinianKaryawan from '../../components/articles/Art
 import ArticleIdeHampersLebaranPelangganNasabah from '../../components/articles/ArticleIdeHampersLebaranPelangganNasabah.astro';
 import ArticleContohHampersIdulFitriSesuaiJabatan from '../../components/articles/ArticleContohHampersIdulFitriSesuaiJabatan.astro';
 import ArticleHampersTerdekatMalangPerusahaan from '../../components/articles/ArticleHampersTerdekatMalangPerusahaan.astro';
+import ArticlePengadaanHampersLebaranRatusanKaryawan from '../../components/articles/ArticlePengadaanHampersLebaranRatusanKaryawan.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -95,6 +96,17 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'pengadaan-hampers-lebaran-ratusan-karyawan': [
+    ['jawaban-cepat', 'Jawaban cepat: lima tahap pengadaan hampers karyawan'],
+    ['tahap-1-pendataan', 'Tahap 1: pendataan karyawan dan alamat per cabang'],
+    ['tahap-2-paket-anggaran', 'Tahap 2: menentukan paket dan anggaran'],
+    ['tahap-3-dokumen', 'Tahap 3: quotation, PO, dan DP 50 persen'],
+    ['tahap-4-produksi', 'Tahap 4: master sample, produksi, dan QC'],
+    ['tahap-5-distribusi', 'Tahap 5: distribusi hampers per cabang'],
+    ['template-spreadsheet', 'Template spreadsheet pendataan untuk HRD'],
+    ['faq', 'Pertanyaan tentang hampers Lebaran perusahaan'],
+    ['mulai-pengadaan', 'Mulai pengadaan bersama Sekata'],
+  ],
   'hampers-terdekat-malang-perusahaan': [
     ['jawaban-cepat', 'Hampers terdekat di Malang: lokasi dan jangkauan Sekata'],
     ['alamat-kunjungan', 'Alamat dan kunjungan ke studio Sekata'],
@@ -473,6 +485,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'pengadaan-hampers-lebaran-ratusan-karyawan' ? (
+        <>
+          <p class="first-desc-paragraph">Pengadaan hampers Lebaran perusahaan untuk ratusan karyawan dimulai dari satu daftar penerima yang sudah dikonfirmasi setiap cabang.</p>
+          <p class="first-desc-paragraph">Setelah itu, HRD menetapkan paket, menyetujui master sample, lalu mengirim tujuan terjauh lebih dahulu.</p>
+          <p class="first-desc-paragraph">Kode cabang, kuota cadangan, dan satu PIC per lokasi membantu mencegah salah kirim serta keterlambatan.</p>
+        </>
       ) : a.slug === 'hampers-terdekat-malang-perusahaan' ? (
         <>
           <p class="first-desc-paragraph">Vendor hampers terdekat di Malang untuk pesanan perusahaan adalah studio Sekata di Cemorokandang, Kedungkandang, Kota Malang.</p>
@@ -600,6 +618,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'pengadaan-hampers-lebaran-ratusan-karyawan' ? (
+        <ArticlePengadaanHampersLebaranRatusanKaryawan />
       ) : a.slug === 'hampers-terdekat-malang-perusahaan' ? (
         <ArticleHampersTerdekatMalangPerusahaan />
       ) : a.slug === 'contoh-hampers-idul-fitri-sesuai-jabatan' ? (
