@@ -45,6 +45,22 @@ const org={
 </div>
 <script is:inline>
   (function() {
+    var alreadyVisited = false;
+    try {
+      alreadyVisited = sessionStorage.getItem('sekata_visited') === '1';
+      sessionStorage.setItem('sekata_visited', '1');
+    } catch (e) {}
+
+    var splash = document.getElementById('splash-screen');
+    if (alreadyVisited && splash) {
+      // Kunjungan berikutnya di sesi yang sama: langsung sembunyikan tanpa animasi,
+      // supaya pindah halaman tidak terasa seperti "buka dari awal" tiap klik.
+      splash.style.transition = 'none';
+      splash.style.display = 'none';
+      if (splash.parentNode) splash.parentNode.removeChild(splash);
+      return;
+    }
+
     function hideSplash() {
       var splash = document.getElementById('splash-screen');
       if (splash && !splash.classList.contains('splash-hidden')) {
