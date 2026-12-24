@@ -29,6 +29,7 @@ import ArticlePerbandinganPaketHampersLebaranSekata from '../../components/artic
 import ArticleHampersLebaranKekinianKaryawan from '../../components/articles/ArticleHampersLebaranKekinianKaryawan.astro';
 import ArticleIdeHampersLebaranPelangganNasabah from '../../components/articles/ArticleIdeHampersLebaranPelangganNasabah.astro';
 import ArticleContohHampersIdulFitriSesuaiJabatan from '../../components/articles/ArticleContohHampersIdulFitriSesuaiJabatan.astro';
+import ArticleHampersTerdekatMalangPerusahaan from '../../components/articles/ArticleHampersTerdekatMalangPerusahaan.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -94,6 +95,16 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'hampers-terdekat-malang-perusahaan': [
+    ['jawaban-cepat', 'Hampers terdekat di Malang: lokasi dan jangkauan Sekata'],
+    ['alamat-kunjungan', 'Alamat dan kunjungan ke studio Sekata'],
+    ['jangkauan-pengantaran', 'Jangkauan pengantaran langsung Malang Raya'],
+    ['keuntungan-vendor-lokal', 'Keuntungan vendor hampers lokal bagi perusahaan'],
+    ['pesanan-mendadak', 'Pesanan mendadak: apa yang masih mungkin?'],
+    ['cara-memesan', 'Cara memesan hampers perusahaan di Sekata'],
+    ['faq', 'Pertanyaan tentang hampers terdekat di Malang'],
+    ['konsultasi', 'Kunjungi studio atau minta quotation'],
+  ],
   'contoh-hampers-idul-fitri-sesuai-jabatan': [
     ['jawaban-cepat', 'Konsep hamper Lebaran bertingkat untuk perusahaan'],
     ['contoh-per-tingkatan', 'Contoh hampers per tingkatan jabatan'],
@@ -462,6 +473,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'hampers-terdekat-malang-perusahaan' ? (
+        <>
+          <p class="first-desc-paragraph">Vendor hampers terdekat di Malang untuk pesanan perusahaan adalah studio Sekata di Cemorokandang, Kedungkandang, Kota Malang.</p>
+          <p class="first-desc-paragraph">Sekata mengkurasi isi hampers, menerapkan custom logo, dan mengantar langsung ke Kota Malang, Kota Batu, Kepanjen, serta Singosari.</p>
+          <p class="first-desc-paragraph">Anda dapat melihat contoh produk di studio setelah membuat janji temu.</p>
+        </>
       ) : a.slug === 'contoh-hampers-idul-fitri-sesuai-jabatan' ? (
         <p class="first-desc-paragraph">
           Hamper Lebaran perusahaan yang pantas untuk tiap jabatan dibedakan dari isi dan tingkat personalisasinya, bukan dari kesungguhan ucapannya. Contohnya, Paket Bespoke Eksklusif untuk komisaris dan direksi, Samica Ceramic Duo untuk mitra strategis, Jasmine Mug &amp; Cookies untuk manajer, serta Eid Everyday Totebag untuk staf, semuanya dengan identitas brand yang sama.
@@ -583,6 +600,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'hampers-terdekat-malang-perusahaan' ? (
+        <ArticleHampersTerdekatMalangPerusahaan />
       ) : a.slug === 'contoh-hampers-idul-fitri-sesuai-jabatan' ? (
         <ArticleContohHampersIdulFitriSesuaiJabatan />
       ) : a.slug === 'perbandingan-paket-hampers-lebaran-sekata' ? (

@@ -2008,3 +2008,107 @@ articleSchemas['ide-hampers-lebaran-pelanggan-nasabah'] = {
     }
   ]
 };
+
+articleSchemas['hampers-terdekat-malang-perusahaan'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/hampers-terdekat-malang-perusahaan/#article",
+      "headline": "Hampers Terdekat di Malang untuk Kebutuhan Perusahaan Anda",
+      "description": "Hampers terdekat di Malang untuk perusahaan tersedia di Sekata, lengkap dengan antar langsung Malang Raya. Cek sampel dan minta quotation kini.",
+      "image": [
+        "https://sekata.web.id/images/hampers-terdekat-malang-perusahaan.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/hampers-terdekat-malang-perusahaan/#webpage"
+      },
+      "datePublished": "2026-12-24T08:17:00+07:00",
+      "dateModified": "2026-12-24T08:17:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "hampers terdekat, hampers malang, rekomendasi hampers di malang, hampers makanan malang, hampers malang murah, hampers lebaran malang, hampers kota batu"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://sekata.web.id/blog/hampers-terdekat-malang-perusahaan/#localbusiness",
+      "name": "Sekata",
+      "url": "https://sekata.web.id/",
+      "image": "https://sekata.web.id/images/logo.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Bandara Palmerah No. D3-35B, Cemorokandang, Kec. Kedungkandang",
+        "addressLocality": "Kota Malang",
+        "addressRegion": "Jawa Timur",
+        "postalCode": "65138",
+        "addressCountry": "ID"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -7.9907544,
+        "longitude": 112.6804383
+      },
+      "areaServed": [
+        "Kota Malang",
+        "Kota Batu",
+        "Kepanjen",
+        "Singosari"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/hampers-terdekat-malang-perusahaan/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Di mana alamat studio hampers Sekata di Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studio Sekata berada di Jl. Bandara Palmerah No. D3-35B, Cemorokandang, Kedungkandang, Kota Malang 65138. Titik lokasinya tersedia di Google Maps melalui halaman Kontak. Buat janji temu dengan admin Ayu sebelum datang. Dengan begitu, contoh hampers yang Anda perlukan dapat disiapkan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah bisa melihat contoh hampers sebelum memesan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Kunjungan ke studio dijadwalkan lebih dulu melalui WhatsApp. Sekata juga menyediakan pemesanan sampel fisik sebelum produksi massal. Gunakan sampel untuk memeriksa bahan, ukuran box, dan hasil logo. Catat perubahan yang diminta secara tertulis. Catatan tersebut menjadi acuan saat Anda menyetujui mockup akhir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama pengantaran ke Malang, Batu, Kepanjen, dan Singosari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jam antar dikonfirmasi per pesanan karena rute dan jumlah paket berbeda. Keempat wilayah tersebut termasuk jangkauan antar langsung Sekata. Sampaikan batas waktu terima, bukan hanya tanggal acara. Sisakan waktu untuk pemeriksaan dan pembagian paket. Untuk acara pagi, mintalah jadwal antar sehari sebelumnya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah vendor hampers terdekat bisa melayani custom logo dalam jumlah besar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Sekata melayani custom logo untuk pesanan perusahaan. Minimum hampers eksklusif dimulai dari 10 paket. Pesanan di atas 1.000 pcs memerlukan koordinasi jadwal khusus. Siapkan logo dalam format vektor agar hasilnya tajam. Sertakan daftar penerima bila setiap paket memakai nama yang berbeda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana jika hampers dibutuhkan dalam waktu singkat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hubungi admin sebelum menentukan desain. Sebutkan tanggal terima, jumlah paket, dan pagu yang tersedia. Admin akan memeriksa stok serta slot produksi. Pilih isi siap kemas dan personalisasi sederhana. Kartu ucapan berlogo biasanya lebih ringkas daripada mencetak setiap barang. Lakukan pembayaran setelah jadwalnya dikonfirmasi tertulis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa keunggulan vendor hampers lokal dibanding vendor luar kota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vendor lokal memudahkan Anda melihat sampel dan bertemu tim secara langsung. Pengantaran di Malang Raya juga tidak bergantung pada kargo antarkota. Meski begitu, lokasi bukan satu-satunya ukuran. Bandingkan kualitas bahan, kejelasan quotation, waktu produksi, dan tanggung jawab bila ada paket yang rusak."
+          }
+        }
+      ]
+    }
+  ]
+};

@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'hampers-terdekat-malang-perusahaan',
+    metaTitle: 'Hampers Terdekat di Malang untuk Kebutuhan Perusahaan Anda',
+    title: 'Hampers Terdekat di Malang untuk Kebutuhan Perusahaan Anda',
+    category: 'Corporate Gifting',
+    image: 'hampers-terdekat-malang-perusahaan.webp',
+    excerpt: 'Hampers terdekat di Malang untuk perusahaan tersedia di Sekata, lengkap dengan antar langsung Malang Raya. Cek sampel dan minta quotation kini.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-24',
+    readTime: '7'
+  },
+  {
     slug: 'ide-hampers-lebaran-pelanggan-nasabah',
     metaTitle: 'Ide Hampers Lebaran untuk Pelanggan dan Nasabah Perusahaan',
     title: 'Ide Hampers Lebaran untuk Pelanggan dan Nasabah Perusahaan',
