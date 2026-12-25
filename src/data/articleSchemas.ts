@@ -2321,3 +2321,94 @@ articleSchemas['hampers-lebaran-mewah-direksi-komisaris'] = {
     }
   ]
 };
+
+articleSchemas['hampers-lebaran-premium-kirim-jakarta'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-premium-kirim-jakarta/#article",
+      "headline": "Hampers Lebaran Premium dari Malang untuk Kantor di Jakarta",
+      "description": "Hampers Lebaran premium untuk kantor Jakarta dapat dikurasi di Malang dengan packing kayu, sampel jarak jauh, dan garansi. Minta quotation kini.",
+      "image": [
+        "https://sekata.web.id/images/hampers-lebaran-premium-kirim-jakarta.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/hampers-lebaran-premium-kirim-jakarta/#webpage"
+      },
+      "datePublished": "2026-12-25T09:20:00+07:00",
+      "dateModified": "2026-12-25T09:20:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "hampers lebaran premium, hampers premium jakarta, hampers lebaran premium jakarta, hampers jakarta, kirim hampers malang ke jakarta"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-premium-kirim-jakarta/#layanan",
+      "name": "Hampers Lebaran Premium untuk Kantor di Jakarta",
+      "serviceType": "Kurasi dan pengiriman hampers korporat",
+      "description": "Kurasi hampers Lebaran di Malang dengan mockup digital, kemasan berlapis, dan pengiriman kargo ke Jakarta.",
+      "url": "https://sekata.web.id/hampers-lebaran/",
+      "areaServed": {
+        "@type": "City",
+        "name": "Jakarta"
+      },
+      "provider": publisher
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-premium-kirim-jakarta/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa lama pengiriman hampers dari Malang ke Jakarta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lama perjalanan bergantung pada ekspedisi, layanan, dan kepadatan menjelang Lebaran. Mintalah estimasi tertulis untuk alamat tujuan Anda. Hitung juga masa produksi 14 sampai 30 hari kerja setelah desain disetujui dan DP dibayar. Sisakan beberapa hari kosong sebelum acara. Waktu cadangan ini berguna bila perjalanan kargo tertunda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana hampers berbahan kaca dan keramik dilindungi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setiap barang dibungkus plastik pelindung, lalu dimasukkan ke master box tebal. Beberapa lapis bubble wrap ditambahkan untuk meredam benturan. Barang pecah belah juga memakai packing kayu berlabel fragile. Sebutkan isi hampers sejak awal kepada admin. Dengan begitu, jenis kemasan dan biayanya langsung tercantum pada quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah ada garansi jika hampers rusak saat tiba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sekata memberi penggantian unit atau kompensasi untuk cacat produksi dan kelalaian pengemasan. Bentuknya disepakati bersama. Rekam video saat kardus pertama kali dibuka. Kirim video dan foto maksimal 2 x 24 jam setelah paket diterima. Untuk risiko selama perjalanan kargo, pilih tambahan asuransi pengiriman."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa keuntungan biaya memesan dari studio di Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keuntungannya perlu dihitung dari total biaya hingga tiba di Jakarta. Jangan membandingkan harga per paket saja. Masukkan produk, personalisasi, kemasan, ongkos kargo, dan asuransi ke dalam satu tabel. Quotation Sekata merinci komponen tersebut. Bandingkan dengan vendor Jakarta memakai isi serta jumlah yang sama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah bisa dikirim ke banyak alamat di Jabodetabek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Sekata melayani pengiriman multi-alamat ke mitra bisnis atau karyawan di Jabodetabek. Siapkan satu daftar berisi nama, alamat lengkap, nomor penerima, dan jumlah paket. Pisahkan alamat kantor dari alamat rumah. Biaya setiap tujuan dapat berbeda. Mintalah rinciannya sebelum menyetujui pesanan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana persetujuan sampel jika kantor berada di Jakarta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Persetujuan dapat dilakukan tanpa datang ke Malang. Tim mengirim mockup digital lebih dahulu untuk memeriksa logo dan warna. Untuk pesanan dalam jumlah tertentu, contoh fisik dapat dikirim ke kantor Anda. Tunjuk satu orang sebagai penyetuju akhir. Cara ini mencegah revisi berulang dari beberapa divisi."
+          }
+        }
+      ]
+    }
+  ]
+};

@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'hampers-lebaran-premium-kirim-jakarta',
+    metaTitle: 'Hampers Lebaran Premium dari Malang untuk Kantor di Jakarta',
+    title: 'Hampers Lebaran Premium dari Malang untuk Kantor di Jakarta',
+    category: 'Corporate Gifting',
+    image: 'hampers-lebaran-premium-kirim-jakarta.webp',
+    excerpt: 'Hampers Lebaran premium untuk kantor Jakarta dapat dikurasi di Malang dengan packing kayu, sampel jarak jauh, dan garansi. Minta quotation kini.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-25',
+    readTime: '6'
+  },
+  {
     slug: 'hampers-lebaran-mewah-direksi-komisaris',
     metaTitle: 'Hampers Lebaran Mewah untuk Direksi dan Komisaris Senior',
     title: 'Hampers Lebaran Mewah untuk Direksi dan Komisaris Senior',
