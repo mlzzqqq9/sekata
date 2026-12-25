@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'hampers-lebaran-mewah-direksi-komisaris',
+    metaTitle: 'Hampers Lebaran Mewah untuk Direksi dan Komisaris Senior',
+    title: 'Hampers Lebaran Mewah untuk Direksi dan Komisaris Senior',
+    category: 'Corporate Gifting',
+    image: 'hampers-lebaran-mewah-direksi-komisaris.webp',
+    excerpt: 'Hampers Lebaran mewah untuk direksi dan komisaris perlu kurasi rapi, hardbox magnetik, serta personalisasi halus. Ajukan konsultasi ke Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-25',
+    readTime: '6'
+  },
+  {
     slug: 'pengadaan-hampers-lebaran-ratusan-karyawan',
     metaTitle: 'Hampers Lebaran Perusahaan untuk Ratusan Karyawan dan Cabang',
     title: 'Hampers Lebaran Perusahaan untuk Ratusan Karyawan dan Cabang',

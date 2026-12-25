@@ -2233,3 +2233,91 @@ articleSchemas['pengadaan-hampers-lebaran-ratusan-karyawan'] = {
     }
   ]
 };
+
+articleSchemas['hampers-lebaran-mewah-direksi-komisaris'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-mewah-direksi-komisaris/#article",
+      "headline": "Hampers Lebaran Mewah untuk Direksi dan Komisaris Senior",
+      "description": "Hampers Lebaran mewah untuk direksi dan komisaris perlu kurasi rapi, hardbox magnetik, serta personalisasi halus. Ajukan konsultasi ke Sekata.",
+      "image": [
+        "https://sekata.web.id/images/hampers-lebaran-mewah-direksi-komisaris.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/hampers-lebaran-mewah-direksi-komisaris/#webpage"
+      },
+      "datePublished": "2026-12-25T08:20:00+07:00",
+      "dateModified": "2026-12-25T08:20:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "hampers lebaran mewah, hampers mewah, parcel lebaran kekinian, hampers untuk direksi, hampers VIP, hampers premium eksekutif"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-mewah-direksi-komisaris/#paket-bespoke",
+      "name": "Paket Bespoke Eksklusif",
+      "serviceType": "Kurasi hampers dan corporate gift untuk direksi",
+      "description": "Gift set pouch, agenda, pena, dan tumbler dalam hardbox magnetik rigid berbusa presisi dengan grafir laser, deboss, atau plat akrilik custom. Pesanan mulai 10 sampai 20 paket.",
+      "url": "https://sekata.web.id/souvenir-premium-vip/",
+      "areaServed": "ID",
+      "provider": publisher
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/hampers-lebaran-mewah-direksi-komisaris/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa isi hampers Lebaran mewah untuk direksi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isinya dapat berupa pouch, agenda, pena, dan tumbler dalam satu hardbox magnetik. Keempatnya berguna untuk kegiatan kerja sehari-hari. Tambahkan kartu ucapan bernama agar terasa personal. Pilih satu palet warna untuk seluruh isi. Bila menambahkan makanan, periksa masa simpan, pantangan, dan keterangan halal pada produknya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hampers mewah bisa dipesan hanya 10 paket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Paket Bespoke Eksklusif memiliki pesanan minimum yang fleksibel, mulai 10 sampai 20 paket. Jumlah pastinya mengikuti pilihan barang dan teknik personalisasi. Sampaikan daftar penerima kepada admin sejak awal. Admin kemudian mengonfirmasi kemungkinan pengerjaan, harga, serta jadwalnya melalui quotation resmi sebelum Anda membayar DP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mencantumkan nama penerima agar elegan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan huruf berukuran kecil dengan satu teknik yang seragam. Grafir laser cocok untuk logam, sedangkan deboss cocok untuk permukaan kulit. Letakkan nama pada satu atau dua barang saja. Pastikan ejaan dan gelarnya sudah dikonfirmasi. Mintalah mockup setiap nama sebelum pengerjaan dimulai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana memastikan hampers tiba dalam kondisi baik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan busa sesuai bentuk barang, kardus luar, dan packing kayu untuk perjalanan jauh. Konfirmasikan nama petugas yang akan menerima paket. Rekam video sejak kardus masih tersegel. Bila ada kerusakan, segera hubungi admin dengan foto yang jelas. Tanyakan pula cakupan garansi pengiriman sebelum barang diberangkatkan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hampers untuk komisaris BUMN termasuk gratifikasi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pemberian kepada pejabat BUMN dapat termasuk gratifikasi yang perlu diperiksa. Penilaiannya bergantung pada hubungan jabatan, nilai, dan aturan instansi. Hubungi bagian kepatuhan atau unit pengendalian gratifikasi penerima sebelum mengirim. Simpan jawaban tertulisnya sebagai arsip. Bila hadiah tidak diperbolehkan, kirim kartu ucapan tanpa barang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa pilihan parcel Lebaran kekinian untuk pimpinan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih parcel dengan barang fungsional dan desain sederhana. Contohnya set tumbler, agenda, serta pena dalam kotak berwarna netral. Gaya kekinian tidak harus memakai warna terang atau hiasan besar. Keserasian isi lebih mudah diterima oleh pimpinan lintas usia. Tambahkan ucapan singkat agar kiriman tetap hangat."
+          }
+        }
+      ]
+    }
+  ]
+};

@@ -31,6 +31,7 @@ import ArticleIdeHampersLebaranPelangganNasabah from '../../components/articles/
 import ArticleContohHampersIdulFitriSesuaiJabatan from '../../components/articles/ArticleContohHampersIdulFitriSesuaiJabatan.astro';
 import ArticleHampersTerdekatMalangPerusahaan from '../../components/articles/ArticleHampersTerdekatMalangPerusahaan.astro';
 import ArticlePengadaanHampersLebaranRatusanKaryawan from '../../components/articles/ArticlePengadaanHampersLebaranRatusanKaryawan.astro';
+import ArticleHampersLebaranMewahDireksiKomisaris from '../../components/articles/ArticleHampersLebaranMewahDireksiKomisaris.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -96,6 +97,16 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'hampers-lebaran-mewah-direksi-komisaris': [
+    ['jawaban-cepat', 'Jawaban cepat: tiga ciri hampers mewah yang berkelas'],
+    ['elemen-kurasi', 'Elemen kurasi kelas direksi'],
+    ['personalisasi-elegan', 'Personalisasi yang tetap elegan'],
+    ['moq-kecil', 'MOQ kecil 10 sampai 20 paket untuk penerima terbatas'],
+    ['pengiriman-vip', 'Pengiriman VIP langsung ke kantor atau kediaman'],
+    ['etika-kepatuhan', 'Catatan etika dan kepatuhan'],
+    ['faq', 'Pertanyaan tentang hampers Lebaran mewah'],
+    ['pesan-bespoke', 'Pesan Paket Bespoke Eksklusif'],
+  ],
   'pengadaan-hampers-lebaran-ratusan-karyawan': [
     ['jawaban-cepat', 'Jawaban cepat: lima tahap pengadaan hampers karyawan'],
     ['tahap-1-pendataan', 'Tahap 1: pendataan karyawan dan alamat per cabang'],
@@ -485,6 +496,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'hampers-lebaran-mewah-direksi-komisaris' ? (
+        <>
+          <p class="first-desc-paragraph">Hampers Lebaran mewah yang pantas untuk direksi dan komisaris berisi sedikit barang pilihan dengan bahan baik dan kemasan rapi.</p>
+          <p class="first-desc-paragraph">Personalisasinya halus, misalnya nama penerima pada kartu atau grafir kecil pada tumbler.</p>
+          <p class="first-desc-paragraph">Nilainya tetap wajar dan sesuai kebijakan penerima. Kesan berkelas lahir dari ketelitian, bukan dari banyaknya isi.</p>
+        </>
       ) : a.slug === 'pengadaan-hampers-lebaran-ratusan-karyawan' ? (
         <>
           <p class="first-desc-paragraph">Pengadaan hampers Lebaran perusahaan untuk ratusan karyawan dimulai dari satu daftar penerima yang sudah dikonfirmasi setiap cabang.</p>
@@ -618,6 +635,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'hampers-lebaran-mewah-direksi-komisaris' ? (
+        <ArticleHampersLebaranMewahDireksiKomisaris />
       ) : a.slug === 'pengadaan-hampers-lebaran-ratusan-karyawan' ? (
         <ArticlePengadaanHampersLebaranRatusanKaryawan />
       ) : a.slug === 'hampers-terdekat-malang-perusahaan' ? (
