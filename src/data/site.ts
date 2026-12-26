@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'isi-hampers-souvenir-sesuai-profil-penerima',
+    metaTitle: 'Isi Hampers Sesuai Penerima untuk Direksi, Mitra, dan Staf',
+    title: 'Isi Hampers Sesuai Penerima untuk Direksi, Mitra, dan Staf',
+    category: 'Corporate Gifting',
+    image: 'isi-hampers-souvenir-sesuai-profil-penerima.webp',
+    excerpt: 'Isi hampers sesuai penerima lebih mudah disusun dengan matriks direksi, mitra, dan karyawan. Pakai templatenya, lalu konsultasi dengan Sekata.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-26',
+    readTime: '5'
+  },
+  {
     slug: 'keramik-stoneware-hampers-korporat',
     metaTitle: 'Keramik Stoneware Hampers Korporat dan Cara Kirim yang Aman',
     title: 'Keramik Stoneware Hampers Korporat dan Cara Kirim yang Aman',

@@ -2501,3 +2501,116 @@ articleSchemas['keramik-stoneware-hampers-korporat'] = {
     }
   ]
 };
+
+articleSchemas['isi-hampers-souvenir-sesuai-profil-penerima'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#article",
+      "headline": "Isi Hampers Sesuai Penerima untuk Direksi, Mitra, dan Staf",
+      "description": "Isi hampers sesuai penerima lebih mudah disusun dengan matriks direksi, mitra, dan karyawan. Pakai templatenya, lalu konsultasi dengan Sekata.",
+      "image": [
+        "https://sekata.web.id/images/isi-hampers-souvenir-sesuai-profil-penerima.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#webpage"
+      },
+      "datePublished": "2026-12-26T09:16:00+07:00",
+      "dateModified": "2026-12-26T09:16:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "isi hampers sesuai penerima, isi souvenir untuk direksi, hadiah mitra bisnis, hadiah karyawan, segmentasi penerima corporate gift, isi hampers vip, profil penerima hadiah"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#howto",
+      "name": "Lima langkah menyusun matriks penerima hampers",
+      "description": "Langkah procurement dan marketing menentukan isi hampers untuk direksi, mitra bisnis, dan karyawan.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Kumpulkan data",
+          "text": "Catat nama, jabatan, kota, dan penanggung jawab. Hindari daftar tanpa pemilik data.",
+          "url": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#langkah-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Kelompokkan penerima",
+          "text": "Buat tiga tingkatan dengan alasan tertulis. Terlalu banyak tingkatan menyulitkan pengemasan.",
+          "url": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#langkah-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Pilih isi",
+          "text": "Tetapkan satu barang utama dan satu pendamping. Pastikan jumlahnya memenuhi MOQ.",
+          "url": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#langkah-3"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Hitung anggaran",
+          "text": "Gunakan bobot, lalu tambahkan ongkos kirim dan cadangan. Jangan memakai sisa anggaran sebagai cadangan.",
+          "url": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#langkah-4"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Minta persetujuan",
+          "text": "Kunci daftar, mockup, dan tanggal terima. Perubahan setelah produksi dapat menambah biaya.",
+          "url": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#langkah-5"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/isi-hampers-souvenir-sesuai-profil-penerima/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faktor apa yang menentukan isi hampers untuk tiap penerima?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ada empat faktor utama, yaitu hubungan kerja, kegunaan barang, jumlah penerima, dan anggaran. Tambahkan aturan hadiah dari instansi penerima. Hubungan kerja menentukan tingkat personalisasi. Jumlah penerima menentukan pilihan produk karena setiap barang memiliki minimum pesanan. Catat semuanya dalam satu tabel agar mudah disetujui."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa isi souvenir untuk direksi yang tepat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih agenda, pen, pouch, atau tumbler dengan inisial penerima. Kemas dalam hardbox dengan dudukan yang rapi. Paket Bespoke Eksklusif Sekata memuat keempat jenis barang itu. Pesanannya fleksibel mulai 10 sampai 20 pcs. Gunakan logo berukuran kecil. Kartu ucapan yang menyebut nama terasa lebih personal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah mitra bisnis dan karyawan boleh menerima hadiah yang sama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boleh, terutama bila jumlah penerima sedikit dan anggarannya setara. Bedakan kartu ucapan agar pesannya tetap sesuai. Untuk jumlah besar, pemisahan lebih memudahkan pengaturan anggaran. Mitra dapat menerima barang meja atau jamuan. Karyawan dapat menerima barang harian, misalnya tote bag, pouch, atau tumbler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mengecek preferensi penerima tanpa merusak kejutan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tanyakan kepada sekretaris, tim HR, atau penanggung jawab akun. Cukup tanyakan alergi, warna, dan kebiasaan memakai barang. Survei singkat dengan beberapa pilihan juga dapat dipakai. Penerima mengetahui pilihannya, tetapi belum mengetahui hadiah akhirnya. Simpan jawabannya hanya untuk keperluan hadiah dan batasi siapa yang melihatnya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa tingkatan penerima yang ideal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tiga tingkatan cukup untuk banyak program, yaitu direksi, mitra, dan karyawan. Jumlah ini mudah dijelaskan kepada atasan. Tambahkan tingkatan hanya bila kebutuhannya benar-benar berbeda. Setiap tambahan berarti desain, stok, dan pengemasan baru. Periksa pula minimum pesanan. Kelompok yang terlalu kecil dapat digabungkan."
+          }
+        }
+      ]
+    }
+  ]
+};

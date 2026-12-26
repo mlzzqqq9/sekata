@@ -34,6 +34,7 @@ import ArticlePengadaanHampersLebaranRatusanKaryawan from '../../components/arti
 import ArticleHampersLebaranMewahDireksiKomisaris from '../../components/articles/ArticleHampersLebaranMewahDireksiKomisaris.astro';
 import ArticleHampersLebaranPremiumKirimJakarta from '../../components/articles/ArticleHampersLebaranPremiumKirimJakarta.astro';
 import ArticleKeramikStonewareHampersKorporat from '../../components/articles/ArticleKeramikStonewareHampersKorporat.astro';
+import ArticleIsiHampersSouvenirSesuaiProfilPenerima from '../../components/articles/ArticleIsiHampersSouvenirSesuaiProfilPenerima.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -99,6 +100,16 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'isi-hampers-souvenir-sesuai-profil-penerima': [
+    ['jawaban-cepat', 'Jawaban cepat: matriks isi hampers sesuai penerima'],
+    ['memetakan-penerima', 'Bagaimana memetakan penerima hadiah perusahaan?'],
+    ['rekomendasi-isi', 'Rekomendasi isi hampers dan souvenir per tingkatan'],
+    ['alokasi-anggaran', 'Bagaimana membagi anggaran hampers antartingkatan?'],
+    ['konsistensi-brand', 'Cara menjaga konsistensi brand di semua tingkatan'],
+    ['template-matriks', 'Template matriks penerima dalam lima langkah'],
+    ['faq', 'Pertanyaan tentang isi hampers per penerima'],
+    ['konsultasi', 'Konsultasi kurasi isi hampers bersama Sekata'],
+  ],
   'keramik-stoneware-hampers-korporat': [
     ['jawaban-cepat', 'Jawaban cepat: stoneware adalah keramik yang padat dan kokoh'],
     ['stoneware-earthenware-porselen', 'Apa beda stoneware, earthenware, dan porselen?'],
@@ -518,6 +529,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
+        <>
+          <p class="first-desc-paragraph">Isi hampers sesuai penerima ditentukan dari siapa yang menerima, bagaimana barang dipakai, dan berapa anggarannya.</p>
+          <p class="first-desc-paragraph">Direksi cocok dengan gift set berinisial. Mitra bisnis cocok dengan barang meja atau jamuan, sedangkan karyawan membutuhkan barang harian.</p>
+          <p class="first-desc-paragraph">Panduan ini membantu Anda menyusun matriks penerima, membagi anggaran, dan menjaga tampilan brand.</p>
+        </>
       ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (
         <>
           <p class="first-desc-paragraph">Keramik stoneware hampers korporat unggul karena badannya padat, sulit menyerap air, dan pantas dipakai menjamu tamu.</p>
@@ -669,6 +686,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
+        <ArticleIsiHampersSouvenirSesuaiProfilPenerima />
       ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (
         <ArticleKeramikStonewareHampersKorporat />
       ) : a.slug === 'hampers-lebaran-premium-kirim-jakarta' ? (
