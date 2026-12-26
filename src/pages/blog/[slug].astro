@@ -33,6 +33,7 @@ import ArticleHampersTerdekatMalangPerusahaan from '../../components/articles/Ar
 import ArticlePengadaanHampersLebaranRatusanKaryawan from '../../components/articles/ArticlePengadaanHampersLebaranRatusanKaryawan.astro';
 import ArticleHampersLebaranMewahDireksiKomisaris from '../../components/articles/ArticleHampersLebaranMewahDireksiKomisaris.astro';
 import ArticleHampersLebaranPremiumKirimJakarta from '../../components/articles/ArticleHampersLebaranPremiumKirimJakarta.astro';
+import ArticleKeramikStonewareHampersKorporat from '../../components/articles/ArticleKeramikStonewareHampersKorporat.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -98,6 +99,16 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'keramik-stoneware-hampers-korporat': [
+    ['jawaban-cepat', 'Jawaban cepat: stoneware adalah keramik yang padat dan kokoh'],
+    ['stoneware-earthenware-porselen', 'Apa beda stoneware, earthenware, dan porselen?'],
+    ['keamanan-pangan', 'Keamanan pangan keramik berglasir'],
+    ['proteksi-pengiriman', 'Bagaimana hampers keramik aman dikirim?'],
+    ['garansi-penggantian', 'Garansi penggantian dan batas klaim 2 x 24 jam'],
+    ['hampers-keramik-sekata', 'Pilihan hampers keramik stoneware Sekata'],
+    ['faq', 'Pertanyaan tentang keramik stoneware hampers'],
+    ['cara-memesan', 'Cara memesan hampers keramik untuk perusahaan'],
+  ],
   'hampers-lebaran-premium-kirim-jakarta': [
     ['jawaban-cepat', 'Jawaban cepat: hampers premium dari Malang tiba aman di Jakarta'],
     ['alasan-memilih-malang', 'Mengapa perusahaan Jakarta memilih studio kurasi di Malang?'],
@@ -507,6 +518,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (
+        <>
+          <p class="first-desc-paragraph">Keramik stoneware hampers korporat unggul karena badannya padat, sulit menyerap air, dan pantas dipakai menjamu tamu.</p>
+          <p class="first-desc-paragraph">Agar tiba utuh, cangkir perlu dudukan busa, bubble wrap berlapis, dan packing kayu.</p>
+          <p class="first-desc-paragraph">Sekata juga menerima klaim cacat produksi serta kelalaian pengemasan dengan bukti video pembukaan paket.</p>
+        </>
       ) : a.slug === 'hampers-lebaran-premium-kirim-jakarta' ? (
         <>
           <p class="first-desc-paragraph">Memesan hampers Lebaran premium dari Malang untuk kantor di Jakarta aman selama kemasan, asuransi, dan tenggatnya disepakati tertulis.</p>
@@ -652,6 +669,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (
+        <ArticleKeramikStonewareHampersKorporat />
       ) : a.slug === 'hampers-lebaran-premium-kirim-jakarta' ? (
         <ArticleHampersLebaranPremiumKirimJakarta />
       ) : a.slug === 'hampers-lebaran-mewah-direksi-komisaris' ? (

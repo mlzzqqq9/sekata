@@ -2412,3 +2412,94 @@ articleSchemas['hampers-lebaran-premium-kirim-jakarta'] = {
     }
   ]
 };
+
+articleSchemas['keramik-stoneware-hampers-korporat'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#article",
+      "headline": "Keramik Stoneware Hampers Korporat dan Cara Kirim yang Aman",
+      "description": "Keramik stoneware hampers lebih padat dan kokoh untuk hadiah kantor. Kenali bahannya, cara kirim yang aman, dan garansinya, lalu minta quotation.",
+      "image": [
+        "https://sekata.web.id/images/keramik-stoneware-hampers-korporat.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#webpage"
+      },
+      "datePublished": "2026-12-26T08:17:00+07:00",
+      "dateModified": "2026-12-26T08:17:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "keramik stoneware hampers, mug stoneware, keramik stoneware adalah, hampers keramik, samica ceramic duo, keramik vs porselen, hampers keramik aman dikirim"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#produk",
+      "name": "Samica Ceramic Duo",
+      "description": "Dua cangkir stoneware berglasir dan satu saucer dalam hardbox Samica Mubarak. Pesanan mulai 10 pcs.",
+      "image": "https://sekata.web.id/images/products/hampers-samica-ceramic-duo.jpg",
+      "url": "https://sekata.web.id/hampers-lebaran/samica-ceramic-duo/",
+      "material": "Stoneware berglasir",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sekata"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu keramik stoneware?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stoneware adalah keramik yang dibakar pada suhu tinggi, sekitar 1.150 sampai 1.300 derajat Celsius. Pembakaran itu membuat badannya padat dan sulit ditembus air. Tampilannya biasanya lebih tebal dan tidak tembus cahaya. Lapisan glasir membuat permukaannya halus serta mudah dibersihkan. Bahan ini umum dipakai untuk mug, cangkir, dan piring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa beda stoneware, earthenware, dan porselen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perbedaan utamanya ada pada suhu bakar dan kepadatan. Earthenware dibakar paling rendah sehingga lebih berpori. Stoneware dibakar lebih tinggi, lalu menjadi padat dan kokoh. Porselen umumnya dibakar paling tinggi dan tampil lebih halus. Untuk hadiah yang sering dipakai, stoneware menawarkan bentuk mantap dan kesan hangat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah stoneware aman untuk makanan dan minuman panas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Halaman produk Samica Ceramic Duo menyebut bahannya stoneware berglasir dan tahan panas. Hindari perubahan suhu mendadak, misalnya dari kulkas langsung ke air mendidih. Keamanan pangan bergantung pada glasir dan proses pembuatannya. Mintalah keterangan pemasok atau hasil uji bila perusahaan Anda mensyaratkannya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana packing keramik untuk pengiriman luar pulau?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setiap barang dibungkus plastik pelindung, lalu dimasukkan ke master box tebal. Bubble wrap berlapis ditambahkan untuk meredam benturan. Produk pecah belah dan kiriman antarpulau dilengkapi packing kayu berlabel fragile. Tanyakan biaya kayu dan asuransi sejak awal. Keduanya memengaruhi berat serta total ongkos kirim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang terjadi jika keramik pecah saat tiba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kirim video pembukaan paket dan foto detail maksimal 2 x 24 jam setelah diterima. Tim Sekata akan memeriksa penyebabnya. Kelalaian pengemasan dan cacat produksi mendapat unit pengganti atau kompensasi yang disepakati. Kerusakan selama perjalanan kargo dilindungi melalui asuransi tambahan. Karena itu, pilih asuransi untuk kiriman jauh."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hampers Sekata mana yang berisi keramik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ada dua pilihan pada katalog Lebaran. Samica Ceramic Duo berisi dua cangkir stoneware dan satu saucer. Jasmine Mug & Cookies berisi satu cangkir keramik, teh melati, dan cookies. Keduanya dapat dipesan mulai 10 pcs. Samica sesuai untuk mitra senior. Jasmine lebih cocok untuk hadiah yang santai dan siap dinikmati."
+          }
+        }
+      ]
+    }
+  ]
+};

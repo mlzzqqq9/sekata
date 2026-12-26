@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'keramik-stoneware-hampers-korporat',
+    metaTitle: 'Keramik Stoneware Hampers Korporat dan Cara Kirim yang Aman',
+    title: 'Keramik Stoneware Hampers Korporat dan Cara Kirim yang Aman',
+    category: 'Corporate Gifting',
+    image: 'keramik-stoneware-hampers-korporat.webp',
+    excerpt: 'Keramik stoneware hampers lebih padat dan kokoh untuk hadiah kantor. Kenali bahannya, cara kirim yang aman, dan garansinya, lalu minta quotation.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-26',
+    readTime: '6'
+  },
+  {
     slug: 'hampers-lebaran-premium-kirim-jakarta',
     metaTitle: 'Hampers Lebaran Premium dari Malang untuk Kantor di Jakarta',
     title: 'Hampers Lebaran Premium dari Malang untuk Kantor di Jakarta',
