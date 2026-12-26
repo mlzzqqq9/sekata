@@ -2435,17 +2435,15 @@ articleSchemas['keramik-stoneware-hampers-korporat'] = {
       "keywords": "keramik stoneware hampers, mug stoneware, keramik stoneware adalah, hampers keramik, samica ceramic duo, keramik vs porselen, hampers keramik aman dikirim"
     },
     {
-      "@type": "Product",
-      "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#produk",
-      "name": "Samica Ceramic Duo",
+      "@type": "Service",
+      "@id": "https://sekata.web.id/blog/keramik-stoneware-hampers-korporat/#layanan",
+      "name": "Hampers Keramik Samica Ceramic Duo",
+      "serviceType": "Kurasi hampers keramik korporat",
       "description": "Dua cangkir stoneware berglasir dan satu saucer dalam hardbox Samica Mubarak. Pesanan mulai 10 pcs.",
       "image": "https://sekata.web.id/images/products/hampers-samica-ceramic-duo.jpg",
       "url": "https://sekata.web.id/hampers-lebaran/samica-ceramic-duo/",
-      "material": "Stoneware berglasir",
-      "brand": {
-        "@type": "Brand",
-        "name": "Sekata"
-      }
+      "areaServed": "ID",
+      "provider": publisher
     },
     {
       "@type": "FAQPage",
