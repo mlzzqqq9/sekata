@@ -2731,3 +2731,129 @@ articleSchemas['souvenir-pernikahan-premium-tamu-relasi-bisnis'] = {
     }
   ]
 };
+
+articleSchemas['souvenir-pernikahan-unik-kulit-kanvas'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-unik-kulit-kanvas/#article",
+      "headline": "Souvenir Pernikahan Unik dari Kulit dan Kanvas yang Terpakai",
+      "description": "Souvenir pernikahan unik berbahan kulit sintetis dan kanvas yang dipakai tamu setelah acara. Bandingkan 8 pilihan, ukuran, dan MOQ, lalu pesan.",
+      "image": [
+        "https://sekata.web.id/images/souvenir-pernikahan-unik-kulit-kanvas.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/souvenir-pernikahan-unik-kulit-kanvas/#webpage"
+      },
+      "datePublished": "2026-12-28T09:10:00+07:00",
+      "dateModified": "2026-12-28T09:10:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "souvenir pernikahan unik, souvenir pernikahan unik dan elegan, souvenir unik dan bermanfaat, ide souvenir pernikahan, souvenir kulit pernikahan, souvenir kanvas"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-unik-kulit-kanvas/#daftar",
+      "name": "Delapan souvenir pernikahan unik kulit dan kanvas",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Quilted Pouch Star",
+          "url": "https://sekata.web.id/souvenir-wedding/quilted-pouch-star/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Duo Pouch Canvas Leather",
+          "url": "https://sekata.web.id/souvenir-wedding/duo-pouch-canvas-leather/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Card Holder Wavy",
+          "url": "https://sekata.web.id/souvenir-wedding/card-holder-wavy/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Card Holder Arch",
+          "url": "https://sekata.web.id/souvenir-wedding/card-holder-arch/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Canvas Tote Leather",
+          "url": "https://sekata.web.id/souvenir-wedding/canvas-tote-leather/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Canvas Tote Bag Trio",
+          "url": "https://sekata.web.id/souvenir-wedding/canvas-tote-bag-trio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Satin Flower Scrunchie",
+          "url": "https://sekata.web.id/souvenir-wedding/satin-flower-scrunchie/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Resin Flower Clip",
+          "url": "https://sekata.web.id/souvenir-wedding/resin-flower-clip/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-unik-kulit-kanvas/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa ciri souvenir pernikahan yang unik tetapi tetap elegan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cirinya ada pada satu detail yang menonjol, misalnya tepi bergelombang atau jahitan bintang. Bagian lain dibuat sederhana. Warnanya tenang dan mudah dipadukan dengan pakaian. Nama mempelai tampil kecil sehingga tamu nyaman memakainya. Kemasan rapi melengkapi kesan elegan. Kartu ucapan singkat sudah cukup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapa souvenir kulit dan kanvas sering dipakai tamu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bentuknya mengikuti kebutuhan harian, seperti membawa kartu, ponsel, atau belanjaan. Tamu tidak perlu mencari tempat pajangan. Kanvas kuat dan mudah dibersihkan. Kulit sintetis terlihat rapi untuk acara kerja. Tetap sesuaikan dengan profil tamu. Barang terbaik adalah barang yang memang mereka butuhkan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah souvenir unik bisa dipesan dalam jumlah ratusan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa, pouch dan tote bag dalam daftar ini mulai dari 50 pcs. Card holder dan aksesori rambut mulai dari 100 pcs. Untuk ratusan pcs, kunci desain dan warna lebih awal. Tambahkan cadangan kecil untuk tamu tak terduga. Pesanan di atas 1.000 pcs memerlukan jadwal khusus dari admin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana menambahkan inisial tanpa merusak tampilan souvenir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan inisial berukuran kecil dengan jenis huruf yang mudah dibaca. Letakkan di sudut bawah atau dekat ritsleting. Pilih deboss bila Anda ingin hasil yang tenang. Pilih foil bila tema acaranya lebih mewah. Lihat mockup sebelum menyetujui produksi. Pindahkan tanggal lengkap ke kartu ucapan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama produksi souvenir kulit custom?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Produksi standar Sekata berkisar 14 sampai 30 hari kerja. Hitungannya dimulai setelah desain disetujui dan uang muka dikonfirmasi. Mulailah konsultasi dua sampai tiga bulan sebelum acara. Waktu itu memberi ruang untuk memilih bahan dan merevisi desain. Sampaikan tanggal acara sejak awal, terutama untuk pesanan mendesak."
+          }
+        }
+      ]
+    }
+  ]
+};

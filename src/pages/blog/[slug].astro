@@ -36,6 +36,7 @@ import ArticleHampersLebaranPremiumKirimJakarta from '../../components/articles/
 import ArticleKeramikStonewareHampersKorporat from '../../components/articles/ArticleKeramikStonewareHampersKorporat.astro';
 import ArticleIsiHampersSouvenirSesuaiProfilPenerima from '../../components/articles/ArticleIsiHampersSouvenirSesuaiProfilPenerima.astro';
 import ArticleSouvenirPernikahanPremiumTamuRelasiBisnis from '../../components/articles/ArticleSouvenirPernikahanPremiumTamuRelasiBisnis.astro';
+import ArticleSouvenirPernikahanUnikKulitKanvas from '../../components/articles/ArticleSouvenirPernikahanUnikKulitKanvas.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -101,6 +102,14 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'souvenir-pernikahan-unik-kulit-kanvas': [
+    ['jawaban-cepat', 'Jawaban cepat: souvenir pernikahan unik yang dipakai tamu'],
+    ['delapan-souvenir', 'Delapan souvenir unik kulit dan kanvas'],
+    ['personalisasi-inisial', 'Personalisasi inisial dengan deboss atau hot stamping'],
+    ['tema-warna', 'Memadukan souvenir dengan tema warna pernikahan'],
+    ['faq', 'Pertanyaan tentang souvenir pernikahan unik'],
+    ['cara-pesan', 'Cara pesan souvenir kulit dan kanvas di Sekata'],
+  ],
   'souvenir-pernikahan-premium-tamu-relasi-bisnis': [
     ['jawaban-cepat', 'Jawaban cepat: kriteria souvenir pernikahan untuk relasi bisnis'],
     ['dua-lapis', 'Bagaimana membedakan souvenir tamu VIP dan tamu umum?'],
@@ -545,6 +554,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
           <p class="first-desc-paragraph">Penandanya cukup inisial kecil kedua mempelai. Dopp kit, tempat kartu, clutch, dan gift set termasuk pilihan yang aman.</p>
           <p class="first-desc-paragraph">Panduan ini membantu Anda membagi souvenir untuk tamu kehormatan dan tamu umum tanpa berlebihan.</p>
         </>
+      ) : a.slug === 'souvenir-pernikahan-unik-kulit-kanvas' ? (
+        <>
+          <p class="first-desc-paragraph">Souvenir pernikahan unik dan elegan yang benar-benar dipakai tamu adalah pouch, card holder, dan tote bag berukuran pas.</p>
+          <p class="first-desc-paragraph">Bahannya kanvas atau kulit sintetis, dengan inisial mempelai yang kecil. Tamu memakainya untuk kartu, kosmetik, atau belanja.</p>
+          <p class="first-desc-paragraph">Berikut delapan pilihan Sekata beserta ukuran, personalisasi, dan jumlah pesanan minimumnya.</p>
+        </>
       ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
         <>
           <p class="first-desc-paragraph">Isi hampers sesuai penerima ditentukan dari siapa yang menerima, bagaimana barang dipakai, dan berapa anggarannya.</p>
@@ -704,6 +719,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleBoxHampersPremiumPerusahaan />
       ) : a.slug === 'souvenir-pernikahan-premium-tamu-relasi-bisnis' ? (
         <ArticleSouvenirPernikahanPremiumTamuRelasiBisnis />
+      ) : a.slug === 'souvenir-pernikahan-unik-kulit-kanvas' ? (
+        <ArticleSouvenirPernikahanUnikKulitKanvas />
       ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
         <ArticleIsiHampersSouvenirSesuaiProfilPenerima />
       ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (

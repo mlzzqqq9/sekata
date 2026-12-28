@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'souvenir-pernikahan-unik-kulit-kanvas',
+    metaTitle: 'Souvenir Pernikahan Unik dari Kulit dan Kanvas yang Terpakai',
+    title: 'Souvenir Pernikahan Unik dari Kulit dan Kanvas yang Terpakai',
+    category: 'Wedding Guide',
+    image: 'souvenir-pernikahan-unik-kulit-kanvas.webp',
+    excerpt: 'Souvenir pernikahan unik berbahan kulit sintetis dan kanvas yang dipakai tamu setelah acara. Bandingkan 8 pilihan, ukuran, dan MOQ, lalu pesan.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-28',
+    readTime: '6'
+  },
+  {
     slug: 'souvenir-pernikahan-premium-tamu-relasi-bisnis',
     metaTitle: 'Souvenir Pernikahan Premium untuk Tamu VIP dan Relasi Bisnis',
     title: 'Souvenir Pernikahan Premium untuk Tamu VIP dan Relasi Bisnis',
