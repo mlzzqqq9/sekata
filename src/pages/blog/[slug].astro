@@ -35,6 +35,7 @@ import ArticleHampersLebaranMewahDireksiKomisaris from '../../components/article
 import ArticleHampersLebaranPremiumKirimJakarta from '../../components/articles/ArticleHampersLebaranPremiumKirimJakarta.astro';
 import ArticleKeramikStonewareHampersKorporat from '../../components/articles/ArticleKeramikStonewareHampersKorporat.astro';
 import ArticleIsiHampersSouvenirSesuaiProfilPenerima from '../../components/articles/ArticleIsiHampersSouvenirSesuaiProfilPenerima.astro';
+import ArticleSouvenirPernikahanPremiumTamuRelasiBisnis from '../../components/articles/ArticleSouvenirPernikahanPremiumTamuRelasiBisnis.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -100,6 +101,15 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'souvenir-pernikahan-premium-tamu-relasi-bisnis': [
+    ['jawaban-cepat', 'Jawaban cepat: kriteria souvenir pernikahan untuk relasi bisnis'],
+    ['dua-lapis', 'Bagaimana membedakan souvenir tamu VIP dan tamu umum?'],
+    ['pilihan-sekata', 'Pilihan souvenir pernikahan premium dari Sekata'],
+    ['monogram-kemasan', 'Personalisasi monogram dan kemasan'],
+    ['pengiriman-venue', 'Pengiriman ke venue di Malang, Surabaya, Jakarta, dan Bali'],
+    ['faq', 'Pertanyaan tentang souvenir pernikahan untuk tamu VIP'],
+    ['cara-pesan', 'Cara pesan souvenir pernikahan untuk relasi bisnis'],
+  ],
   'isi-hampers-souvenir-sesuai-profil-penerima': [
     ['jawaban-cepat', 'Jawaban cepat: matriks isi hampers sesuai penerima'],
     ['memetakan-penerima', 'Bagaimana memetakan penerima hadiah perusahaan?'],
@@ -529,6 +539,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <p class="first-desc-paragraph">
           Box hampers premium untuk perusahaan yang paling cocok bergantung pada kebutuhan: hardbox magnetik untuk kesan paling mewah, semi-hardbox untuk anggaran menengah, sliding box kraft untuk kesan natural, dan besek bambu modern untuk tema Nusantara.
         </p>
+      ) : a.slug === 'souvenir-pernikahan-premium-tamu-relasi-bisnis' ? (
+        <>
+          <p class="first-desc-paragraph">Souvenir pernikahan yang pantas untuk relasi bisnis dan pejabat adalah barang fungsional, berwarna netral, dan dikemas rapi.</p>
+          <p class="first-desc-paragraph">Penandanya cukup inisial kecil kedua mempelai. Dopp kit, tempat kartu, clutch, dan gift set termasuk pilihan yang aman.</p>
+          <p class="first-desc-paragraph">Panduan ini membantu Anda membagi souvenir untuk tamu kehormatan dan tamu umum tanpa berlebihan.</p>
+        </>
       ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
         <>
           <p class="first-desc-paragraph">Isi hampers sesuai penerima ditentukan dari siapa yang menerima, bagaimana barang dipakai, dan berapa anggarannya.</p>
@@ -686,6 +702,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleApaItuHampersKorporatBedaParcel />
       ) : a.slug === 'box-hampers-premium-perusahaan' ? (
         <ArticleBoxHampersPremiumPerusahaan />
+      ) : a.slug === 'souvenir-pernikahan-premium-tamu-relasi-bisnis' ? (
+        <ArticleSouvenirPernikahanPremiumTamuRelasiBisnis />
       ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (
         <ArticleIsiHampersSouvenirSesuaiProfilPenerima />
       ) : a.slug === 'keramik-stoneware-hampers-korporat' ? (

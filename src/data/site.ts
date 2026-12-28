@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'souvenir-pernikahan-premium-tamu-relasi-bisnis',
+    metaTitle: 'Souvenir Pernikahan Premium untuk Tamu VIP dan Relasi Bisnis',
+    title: 'Souvenir Pernikahan Premium untuk Tamu VIP dan Relasi Bisnis',
+    category: 'Wedding Guide',
+    image: 'souvenir-pernikahan-premium-tamu-relasi-bisnis.webp',
+    excerpt: 'Souvenir pernikahan premium untuk relasi bisnis perlu berguna, rapi, dan personal. Bandingkan pilihan kulit serta gift set, lalu minta quotation.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-28',
+    readTime: '5'
+  },
+  {
     slug: 'isi-hampers-souvenir-sesuai-profil-penerima',
     metaTitle: 'Isi Hampers Sesuai Penerima untuk Direksi, Mitra, dan Staf',
     title: 'Isi Hampers Sesuai Penerima untuk Direksi, Mitra, dan Staf',

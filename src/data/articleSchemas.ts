@@ -2614,3 +2614,120 @@ articleSchemas['isi-hampers-souvenir-sesuai-profil-penerima'] = {
     }
   ]
 };
+
+articleSchemas['souvenir-pernikahan-premium-tamu-relasi-bisnis'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-premium-tamu-relasi-bisnis/#article",
+      "headline": "Souvenir Pernikahan Premium untuk Tamu VIP dan Relasi Bisnis",
+      "description": "Souvenir pernikahan premium untuk relasi bisnis perlu berguna, rapi, dan personal. Bandingkan pilihan kulit serta gift set, lalu minta quotation.",
+      "image": [
+        "https://sekata.web.id/images/souvenir-pernikahan-premium-tamu-relasi-bisnis.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/souvenir-pernikahan-premium-tamu-relasi-bisnis/#webpage"
+      },
+      "datePublished": "2026-12-28T08:33:00+07:00",
+      "dateModified": "2026-12-28T08:33:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "souvenir pernikahan, souvenir pernikahan premium, souvenir pernikahan bermanfaat, souvenir pernikahan dan harganya, souvenir nikah tamu VIP"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-premium-tamu-relasi-bisnis/#pilihan",
+      "name": "Pilihan souvenir pernikahan premium untuk relasi bisnis",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Leather Dopp Kit Series",
+          "url": "https://sekata.web.id/souvenir-wedding/leather-dopp-kit-trio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Card Holder Arch Curved",
+          "url": "https://sekata.web.id/souvenir-wedding/card-holder-arch/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Card Holder Gelombang Kulit",
+          "url": "https://sekata.web.id/souvenir-wedding/card-holder-wavy/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Clutch Kulit Minimalis Hitam",
+          "url": "https://sekata.web.id/souvenir-wedding/clutch-leather-black/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Paket Gift Set Wedding Eksklusif",
+          "url": "https://sekata.web.id/souvenir-wedding/wedding-gift-set-exclusive/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-premium-tamu-relasi-bisnis/#layanan",
+      "name": "Souvenir pernikahan premium untuk tamu relasi bisnis",
+      "serviceType": "Kurasi dan personalisasi souvenir pernikahan",
+      "description": "Kurasi dopp kit, card holder, clutch, dan gift set dengan personalisasi inisial mempelai.",
+      "url": "https://sekata.web.id/souvenir-wedding/",
+      "areaServed": "ID",
+      "provider": publisher
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-premium-tamu-relasi-bisnis/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa souvenir pernikahan yang terkesan mewah tetapi tidak berlebihan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih satu barang fungsional dengan warna netral dan jahitan rapi. Clutch hitam atau tempat kartu dua warna sudah cukup berkelas. Batasi personalisasi pada inisial kecil. Hindari foto mempelai berukuran besar pada barang yang dipakai harian. Kemasan sederhana dengan pita rapi terasa lebih tenang daripada hiasan yang ramai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Material apa yang cocok untuk souvenir pernikahan kalangan eksekutif?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kulit sintetis cocok karena tampil rapi dan mudah dilap. Dopp kit, clutch, dan card holder Sekata memakai bahan jenis ini. Material sintetis tidak sama dengan kulit asli. Sebutkan jenisnya dengan jujur bila tamu bertanya. Mintalah sampel fisik untuk memeriksa tekstur, warna, dan jahitan sebelum memesan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa kisaran harga souvenir pernikahan premium per pcs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harga bergantung pada produk, jumlah, personalisasi, dan kemasan. Karena itu, Sekata menyampaikannya melalui quotation atau penawaran resmi. Kirim jumlah tamu dan anggaran per orang sejak awal. Tim dapat menyaring pilihan yang sesuai. Pastikan penawaran memuat biaya kemasan dan estimasi ongkos kirim agar mudah dibandingkan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah souvenir pernikahan bisa diberi monogram inisial mempelai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa, misalnya Card Holder Arch memakai foil emas atau perak untuk inisial. Clutch hitam memakai deboss, yaitu cetak tekan ke dalam. Dopp kit menyediakan pilihan grafir laser atau emboss. Setiap teknik memberi hasil berbeda pada bahan. Periksa ejaan, urutan nama, dan ukuran inisial pada mockup sebelum menyetujuinya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kapan sebaiknya memesan souvenir untuk pernikahan keluarga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mulailah konsultasi sekitar dua sampai tiga bulan sebelum acara. Waktu itu memberi ruang untuk sampel, revisi inisial, produksi, dan pengiriman. Tambahkan waktu bila acara berlangsung di luar kota. Barang sebaiknya tiba beberapa hari sebelum resepsi. Kunci jumlah tamu kehormatan lebih dahulu karena paketnya membutuhkan persiapan lebih banyak."
+          }
+        }
+      ]
+    }
+  ]
+};
