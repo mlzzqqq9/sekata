@@ -2927,3 +2927,83 @@ articleSchemas['rincian-harga-souvenir-pernikahan-premium'] = {
     }
   ]
 };
+
+articleSchemas['souvenir-pernikahan-mewah-moq-kecil'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-mewah-moq-kecil/#article",
+      "headline": "Souvenir Pernikahan Mewah MOQ Kecil untuk Tamu Kehormatan",
+      "description": "Souvenir pernikahan mewah bisa dipesan mulai 10 paket untuk tamu kehormatan. Cek isi gift set, kemasan, dan jadwal produksi, lalu konsultasi.",
+      "image": [
+        "https://sekata.web.id/images/souvenir-pernikahan-mewah-moq-kecil.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/souvenir-pernikahan-mewah-moq-kecil/#webpage"
+      },
+      "datePublished": "2026-12-29T09:20:00+07:00",
+      "dateModified": "2026-12-29T09:20:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "souvenir pernikahan mewah, souvenir pernikahan murah tapi mewah, souvenir pernikahan unik dan elegan, souvenir VIP pernikahan, gift set tamu kehormatan"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-mewah-moq-kecil/#gift-set",
+      "name": "Paket Gift Set Wedding Eksklusif",
+      "serviceType": "Kurasi souvenir pernikahan untuk tamu kehormatan",
+      "description": "Gift set tote bag kanvas, pouch, lilin aromaterapi, dan kartu ucapan dalam hardbox berpita. Pesanan mulai 10 paket.",
+      "url": "https://sekata.web.id/souvenir-wedding/wedding-gift-set-exclusive/",
+      "areaServed": "ID",
+      "provider": publisher
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/souvenir-pernikahan-mewah-moq-kecil/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa minimal pesanan souvenir pernikahan mewah di Sekata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding Gift Set Exclusive dapat dipesan mulai 10 paket. Paket Bespoke Eksklusif fleksibel mulai 10–20 pcs. Pouch dan card holder satuan punya minimum berbeda, umumnya 50–100 pcs. Jumlah di bawah itu perlu didiskusikan. Sebutkan jumlah penerima sejak awal agar admin menyarankan paket yang tepat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa isi gift set untuk tamu kehormatan pernikahan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding Gift Set Exclusive berisi tote bag kanvas, pouch, lilin aromaterapi, dan kartu ucapan. Semuanya disusun dalam hardbox berpita. Paket Bespoke berisi pouch, agenda, pen, dan tumbler. Pilihan ini cocok untuk tamu yang aktif bekerja. Isi keduanya bisa dikombinasikan setelah berkonsultasi dengan admin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah harga per pcs lebih mahal untuk pesanan kecil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Biasanya iya. Biaya persiapan cetak dibagi ke jumlah barang yang lebih sedikit. Bahan dan kemasan tetap dihitung per paket. Karena itu, selisihnya bergantung pada teknik personalisasi yang Anda pilih. Mintalah dua penawaran, misalnya untuk 10 dan 20 paket. Anda bisa melihat perbedaannya dengan jelas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama produksi untuk 10 sampai 20 pcs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paket Bespoke dikerjakan mengikuti jadwal acara. Tanggal pastinya dikonfirmasi setelah desain dan isi paket disetujui. Sebagai patokan, produksi standar Sekata berkisar 14–30 hari kerja. Waktu kirim belum termasuk. Jumlah kecil tidak selalu berarti selesai cepat. Pembuatan contoh dan revisi tetap membutuhkan waktu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisakah souvenir VIP dikombinasikan dengan souvenir tamu umum?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Gunakan gift set untuk tamu kehormatan dan satu barang fungsional untuk tamu umum. Samakan warna, inisial, dan gaya kartu agar keduanya terlihat serasi. Pesan bersamaan supaya jadwalnya lebih mudah diatur. Mintalah rincian terpisah untuk setiap kelompok. Cara ini membuat anggaran keluarga lebih mudah dibaca."
+          }
+        }
+      ]
+    }
+  ]
+};

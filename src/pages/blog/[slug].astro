@@ -38,6 +38,7 @@ import ArticleIsiHampersSouvenirSesuaiProfilPenerima from '../../components/arti
 import ArticleSouvenirPernikahanPremiumTamuRelasiBisnis from '../../components/articles/ArticleSouvenirPernikahanPremiumTamuRelasiBisnis.astro';
 import ArticleSouvenirPernikahanUnikKulitKanvas from '../../components/articles/ArticleSouvenirPernikahanUnikKulitKanvas.astro';
 import ArticleRincianHargaSouvenirPernikahanPremium from '../../components/articles/ArticleRincianHargaSouvenirPernikahanPremium.astro';
+import ArticleSouvenirPernikahanMewahMoqKecil from '../../components/articles/ArticleSouvenirPernikahanMewahMoqKecil.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -103,6 +104,16 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'souvenir-pernikahan-mewah-moq-kecil': [
+    ['jawaban-cepat', 'Jawaban cepat: souvenir pernikahan mewah mulai 10 paket'],
+    ['tamu-kehormatan', 'Siapa yang termasuk tamu kehormatan?'],
+    ['isi-gift-set', 'Isi Wedding Gift Set Exclusive dan Paket Bespoke'],
+    ['struktur-harga', 'Struktur harga untuk pesanan kecil'],
+    ['kombinasi', 'Kombinasi dengan souvenir tamu umum'],
+    ['jadwal', 'Jadwal produksi dan pengiriman ke venue'],
+    ['faq', 'Pertanyaan tentang souvenir pernikahan mewah'],
+    ['cara-pesan', 'Cara pesan souvenir VIP pernikahan'],
+  ],
   'rincian-harga-souvenir-pernikahan-premium': [
     ['jawaban-cepat', 'Jawaban cepat: lima komponen harga souvenir pernikahan'],
     ['komponen-biaya', 'Apa saja komponen biaya souvenir pernikahan?'],
@@ -564,6 +575,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
           <p class="first-desc-paragraph">Penandanya cukup inisial kecil kedua mempelai. Dopp kit, tempat kartu, clutch, dan gift set termasuk pilihan yang aman.</p>
           <p class="first-desc-paragraph">Panduan ini membantu Anda membagi souvenir untuk tamu kehormatan dan tamu umum tanpa berlebihan.</p>
         </>
+      ) : a.slug === 'souvenir-pernikahan-mewah-moq-kecil' ? (
+        <>
+          <p class="first-desc-paragraph">Souvenir pernikahan mewah bisa dipesan dalam jumlah kecil khusus untuk tamu kehormatan. Di Sekata, gift set tersedia mulai 10 paket.</p>
+          <p class="first-desc-paragraph">Pilihan Bespoke fleksibel mulai 10–20 pcs. Isinya dapat diberi nama penerima, kartu, dan kemasan khusus.</p>
+          <p class="first-desc-paragraph">Dengan begitu, Anda tidak perlu memesan ratusan paket hanya untuk melayani satu meja istimewa.</p>
+        </>
       ) : a.slug === 'rincian-harga-souvenir-pernikahan-premium' ? (
         <>
           <p class="first-desc-paragraph">Harga souvenir pernikahan premium umumnya direncanakan sekitar Rp50.000–Rp100.000 per pcs, termasuk personalisasi, kemasan, kartu, dan ongkir.</p>
@@ -735,6 +752,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleBoxHampersPremiumPerusahaan />
       ) : a.slug === 'souvenir-pernikahan-premium-tamu-relasi-bisnis' ? (
         <ArticleSouvenirPernikahanPremiumTamuRelasiBisnis />
+      ) : a.slug === 'souvenir-pernikahan-mewah-moq-kecil' ? (
+        <ArticleSouvenirPernikahanMewahMoqKecil />
       ) : a.slug === 'rincian-harga-souvenir-pernikahan-premium' ? (
         <ArticleRincianHargaSouvenirPernikahanPremium />
       ) : a.slug === 'souvenir-pernikahan-unik-kulit-kanvas' ? (

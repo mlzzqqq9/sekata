@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'souvenir-pernikahan-mewah-moq-kecil',
+    metaTitle: 'Souvenir Pernikahan Mewah MOQ Kecil untuk Tamu Kehormatan',
+    title: 'Souvenir Pernikahan Mewah MOQ Kecil untuk Tamu Kehormatan',
+    category: 'Wedding Guide',
+    image: 'souvenir-pernikahan-mewah-moq-kecil.webp',
+    excerpt: 'Souvenir pernikahan mewah bisa dipesan mulai 10 paket untuk tamu kehormatan. Cek isi gift set, kemasan, dan jadwal produksi, lalu konsultasi.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-29',
+    readTime: '6'
+  },
+  {
     slug: 'rincian-harga-souvenir-pernikahan-premium',
     metaTitle: 'Harga Souvenir Pernikahan Premium dan Cara Baca Penawaran',
     title: 'Harga Souvenir Pernikahan Premium dan Cara Baca Penawaran',
