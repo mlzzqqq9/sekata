@@ -416,6 +416,18 @@ export const products: Product[] = [
 
 export const articles = [
   {
+    slug: 'rincian-harga-souvenir-pernikahan-premium',
+    metaTitle: 'Harga Souvenir Pernikahan Premium dan Cara Baca Penawaran',
+    title: 'Harga Souvenir Pernikahan Premium dan Cara Baca Penawaran',
+    category: 'Wedding Guide',
+    image: 'rincian-harga-souvenir-pernikahan-premium.webp',
+    excerpt: 'Harga souvenir pernikahan premium terbentuk dari bahan, personalisasi, kemasan, kartu, dan ongkir. Pelajari cara baca quotation, lalu konsultasi.',
+    author: 'Tim Editorial',
+    reviewedBy: 'Editor Konten',
+    dateModified: '2026-12-29',
+    readTime: '6'
+  },
+  {
     slug: 'souvenir-pernikahan-unik-kulit-kanvas',
     metaTitle: 'Souvenir Pernikahan Unik dari Kulit dan Kanvas yang Terpakai',
     title: 'Souvenir Pernikahan Unik dari Kulit dan Kanvas yang Terpakai',

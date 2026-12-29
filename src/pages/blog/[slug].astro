@@ -37,6 +37,7 @@ import ArticleKeramikStonewareHampersKorporat from '../../components/articles/Ar
 import ArticleIsiHampersSouvenirSesuaiProfilPenerima from '../../components/articles/ArticleIsiHampersSouvenirSesuaiProfilPenerima.astro';
 import ArticleSouvenirPernikahanPremiumTamuRelasiBisnis from '../../components/articles/ArticleSouvenirPernikahanPremiumTamuRelasiBisnis.astro';
 import ArticleSouvenirPernikahanUnikKulitKanvas from '../../components/articles/ArticleSouvenirPernikahanUnikKulitKanvas.astro';
+import ArticleRincianHargaSouvenirPernikahanPremium from '../../components/articles/ArticleRincianHargaSouvenirPernikahanPremium.astro';
 
 export function getStaticPaths() {
   const paths: any[] = articles.map((a) => ({ params: { slug: a.slug }, props: { a } }));
@@ -102,6 +103,15 @@ const personal = a.slug === 'hampers-yang-lebih-personal';
 const tips = a.slug === 'persiapan-souvenir-acara';
 
 const tocMap: Record<string, [string, string][]> = {
+  'rincian-harga-souvenir-pernikahan-premium': [
+    ['jawaban-cepat', 'Jawaban cepat: lima komponen harga souvenir pernikahan'],
+    ['komponen-biaya', 'Apa saja komponen biaya souvenir pernikahan?'],
+    ['jumlah-pesanan', 'Pengaruh jumlah pesanan terhadap harga souvenir'],
+    ['membaca-quotation', 'Cara membaca quotation tanpa biaya tersembunyi'],
+    ['struktur-penawaran', 'Contoh struktur penawaran Sekata'],
+    ['faq', 'Pertanyaan tentang harga souvenir pernikahan'],
+    ['minta-penawaran', 'Minta penawaran souvenir pernikahan'],
+  ],
   'souvenir-pernikahan-unik-kulit-kanvas': [
     ['jawaban-cepat', 'Jawaban cepat: souvenir pernikahan unik yang dipakai tamu'],
     ['delapan-souvenir', 'Delapan souvenir unik kulit dan kanvas'],
@@ -554,6 +564,12 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
           <p class="first-desc-paragraph">Penandanya cukup inisial kecil kedua mempelai. Dopp kit, tempat kartu, clutch, dan gift set termasuk pilihan yang aman.</p>
           <p class="first-desc-paragraph">Panduan ini membantu Anda membagi souvenir untuk tamu kehormatan dan tamu umum tanpa berlebihan.</p>
         </>
+      ) : a.slug === 'rincian-harga-souvenir-pernikahan-premium' ? (
+        <>
+          <p class="first-desc-paragraph">Harga souvenir pernikahan premium umumnya direncanakan sekitar Rp50.000–Rp100.000 per pcs, termasuk personalisasi, kemasan, kartu, dan ongkir.</p>
+          <p class="first-desc-paragraph">Angka akhirnya bergantung pada bahan, teknik cetak nama, jenis kemasan, jumlah pesanan, dan kota tujuan.</p>
+          <p class="first-desc-paragraph">Kisaran itu adalah simulasi anggaran Sekata, bukan daftar harga. Harga pasti selalu tertulis dalam penawaran resmi.</p>
+        </>
       ) : a.slug === 'souvenir-pernikahan-unik-kulit-kanvas' ? (
         <>
           <p class="first-desc-paragraph">Souvenir pernikahan unik dan elegan yang benar-benar dipakai tamu adalah pouch, card holder, dan tote bag berukuran pas.</p>
@@ -719,6 +735,8 @@ const pageTitle = (a as any).metaTitle ? `${displayMetaTitle} | Sekata Malang` :
         <ArticleBoxHampersPremiumPerusahaan />
       ) : a.slug === 'souvenir-pernikahan-premium-tamu-relasi-bisnis' ? (
         <ArticleSouvenirPernikahanPremiumTamuRelasiBisnis />
+      ) : a.slug === 'rincian-harga-souvenir-pernikahan-premium' ? (
+        <ArticleRincianHargaSouvenirPernikahanPremium />
       ) : a.slug === 'souvenir-pernikahan-unik-kulit-kanvas' ? (
         <ArticleSouvenirPernikahanUnikKulitKanvas />
       ) : a.slug === 'isi-hampers-souvenir-sesuai-profil-penerima' ? (

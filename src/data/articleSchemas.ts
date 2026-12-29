@@ -2857,3 +2857,73 @@ articleSchemas['souvenir-pernikahan-unik-kulit-kanvas'] = {
     }
   ]
 };
+
+articleSchemas['rincian-harga-souvenir-pernikahan-premium'] = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sekata.web.id/blog/rincian-harga-souvenir-pernikahan-premium/#article",
+      "headline": "Harga Souvenir Pernikahan Premium dan Cara Baca Penawaran",
+      "description": "Harga souvenir pernikahan premium terbentuk dari bahan, personalisasi, kemasan, kartu, dan ongkir. Pelajari cara baca quotation, lalu konsultasi.",
+      "image": [
+        "https://sekata.web.id/images/rincian-harga-souvenir-pernikahan-premium.webp"
+      ],
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@id": "https://sekata.web.id/blog/rincian-harga-souvenir-pernikahan-premium/#webpage"
+      },
+      "datePublished": "2026-12-29T08:21:00+07:00",
+      "dateModified": "2026-12-29T08:21:00+07:00",
+      "author": author,
+      "publisher": publisher,
+      "keywords": "harga souvenir pernikahan, souvenir pernikahan apa saja, souvenir nikah murah tapi mewah, kado nikah murah tapi berkesan, harga souvenir pernikahan unik dan elegan"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sekata.web.id/blog/rincian-harga-souvenir-pernikahan-premium/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa harga souvenir pernikahan unik dan elegan per pcs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulasi anggaran Sekata memakai kisaran Rp50.000–Rp100.000 per pcs. Kisaran itu memperhitungkan personalisasi, kemasan, kartu, dan ongkir. Pouch dan card holder diperkirakan sekitar Rp40.000–Rp90.000. Tote bag kanvas sekitar Rp35.000–Rp80.000. Semua angka tersebut adalah estimasi. Mintalah quotation untuk mendapatkan harga sesuai pesanan Anda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapa harga souvenir kulit berbeda jauh antarvendor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Istilah “kulit” dapat berarti kulit hewan atau kulit sintetis. Harga dan perawatan keduanya berbeda. Ukuran, ketebalan, furing, ritsleting, dan jahitan juga memengaruhi biaya. Kemasan kadang belum dihitung. Mintalah nama bahan secara tertulis. Lalu bandingkan sampel dengan ukuran dan kemasan yang sama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa biaya tambahan untuk grafir, deboss, atau hot stamping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Biayanya mengikuti ukuran logo, jumlah titik, bahan, dan jumlah pesanan. Karena itu, Sekata mencantumkannya dalam penawaran masing-masing. Deboss dan hot stamping membutuhkan cetakan logam. Biaya cetakan ini dibagi ke seluruh pesanan. Tanyakan apakah biaya cetakan sudah masuk harga per pcs atau ditulis terpisah."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah kemasan dan ongkos kirim sudah termasuk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Belum tentu, karena setiap vendor menulis penawaran dengan cara berbeda. Periksa baris kemasan dan pengiriman satu per satu. Sekata mencantumkan produk, personalisasi, kemasan pelindung, serta estimasi ongkir dalam lembar penawaran. Paket Signature mencakup gratis antar ke Kota Malang dan Batu. Kota lain memakai kargo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mendapat souvenir nikah murah tapi mewah?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih satu barang yang berguna, lalu sederhanakan bagian lainnya. Card holder polos dengan inisial kecil sudah terlihat rapi. Kurangi warna cetak dan pakai satu jenis kemasan. Hitung souvenir per keluarga, bukan per orang. Cara ini juga cocok untuk kado nikah murah tapi berkesan. Tambahkan kartu ucapan yang ditulis tangan."
+          }
+        }
+      ]
+    }
+  ]
+};
